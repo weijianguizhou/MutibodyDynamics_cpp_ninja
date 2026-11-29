@@ -12,3 +12,8 @@ Eigen::Matrix3d skew(const Eigen::Vector3d &v)
         -vy, vx, 0.0;
     return mat;
 }
+
+Eigen::MatrixXd numeric_jacobian(const VecFn &f, const Eigen::VectorXd &x, double rel)
+{
+    return jacobian(f, x, rel);
+}
