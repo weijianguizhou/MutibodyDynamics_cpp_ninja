@@ -1,0 +1,22 @@
+[
+  {
+    "label": "cmake configure (clang)",
+    "command": "cmake",
+    "args": [
+      "-S", ".",
+      "-B", "build",
+      "-G", "Ninja",
+      "-DCMAKE_BUILD_TYPE=Debug",
+      "-DCMAKE_C_COMPILER=D:/Program Files/LLVM/bin/clang.exe",
+      "-DCMAKE_CXX_COMPILER=D:/Program Files/LLVM/bin/clang++.exe",
+      "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "cmake build (clang)",
+    "command": "cmake",
+    "args": ["--build", "build"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "path": "D:/Program Files/LLVM/bin/clangd.exe",
+        "arguments": ["--background-index", "--header-insertion=never"]
+      }
+    }
+  }
+}

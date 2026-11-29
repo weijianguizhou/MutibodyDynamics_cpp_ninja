@@ -5,6 +5,9 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+# 给 clangd 生成 build/compile_commands.json
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 
 
 set(EIGEN_DIR "D:/libs/eigen-5.0.0" CACHE PATH "Eigen 头文件目录")
