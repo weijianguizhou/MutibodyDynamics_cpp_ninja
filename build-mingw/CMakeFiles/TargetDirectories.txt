@@ -1,3 +1,0 @@
-D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir
-D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/edit_cache.dir
-D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/rebuild_cache.dir

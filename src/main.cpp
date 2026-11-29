@@ -17,5 +17,6 @@ int main()
     std::cout << "对应的斜对称矩阵为：\n"
               << tilde_v;
 
+
     return 0;
 }

@@ -1,6 +1,11 @@
 # ninja log v7
-36	3553	8176209276134249	CMakeFiles/main.dir/src/main.cpp.obj	6e7092f85e117ada
-79	2624	8176209276561892	CMakeFiles/main.dir/src/math.cpp.obj	84f1496c620303ca
-3554	4449	8176209311315047	main.exe	87db49578c528a4e
-12	506	8176210752070489	build.ninja	ed2e072b3c5b0e1a
-12	506	8176210752070489	D:/Work/MutibodyDynamics_cpp_ninja/build/cmake_install.cmake	ed2e072b3c5b0e1a
+14	2079	8176221746649742	CMakeFiles/main.dir/src/main.cpp.obj	6e7092f85e117ada
+36	1674	8176221746875725	CMakeFiles/main.dir/src/math.cpp.obj	84f1496c620303ca
+2080	2829	8176221767311000	main.exe	87db49578c528a4e
+12	506	8176224869349021	build.ninja	ed2e072b3c5b0e1a
+12	506	8176224869299098	D:/Work/MutibodyDynamics_cpp_ninja/build/cmake_install.cmake	ed2e072b3c5b0e1a
+49	1752	8176225415646563	CMakeFiles/main.dir/src/math.cpp.obj	84f1496c620303ca
+16	2378	8176225415321046	CMakeFiles/main.dir/src/main.cpp.obj	6e7092f85e117ada
+2378	7198	8176225438944985	main.exe	87db49578c528a4e
+8	1495	8176226280432198	CMakeFiles/main.dir/src/main.cpp.obj	6e7092f85e117ada
+1496	1910	8176226295321124	main.exe	87db49578c528a4e
