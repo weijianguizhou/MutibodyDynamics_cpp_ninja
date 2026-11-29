@@ -20,5 +20,10 @@ if (CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
     add_compile_options(-finput-charset=UTF-8 -fexec-charset=UTF-8)
 endif()
 
-add_executable(main src/main.cpp src/math.cpp)
+add_executable(main
+    src/main.cpp
+    src/math.cpp
+    src/Model/model.cpp
+    src/Model/fourbar.cpp
+)
 target_include_directories(main PRIVATE "${EIGEN_DIR}" "${CMAKE_CURRENT_SOURCE_DIR}/include")

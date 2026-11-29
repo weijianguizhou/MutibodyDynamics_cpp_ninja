@@ -1,13 +1,33 @@
 #pragma once
 
+#include <algorithm>
 #include <cmath>
 #include <functional>
 #include <type_traits>
+#include <vector>
 
 #include <Eigen/Dense>
 
+// ============================================================
 // 基础工具
+// ============================================================
 Eigen::Matrix3d skew(const Eigen::Vector3d &v);
+
+// 列主元高斯消元。
+// 返回 0 成功；1 维度不匹配；3 主元过小（矩阵奇异）。
+int gauss_solve(const Eigen::MatrixXd &A,
+                const Eigen::VectorXd &b,
+                Eigen::VectorXd &x,
+                double tol = 1e-12);
+
+// 兼容报告代码中的旧拼写。
+inline int GuassSolver(const Eigen::MatrixXd &A,
+                       const Eigen::VectorXd &b,
+                       Eigen::VectorXd &x,
+                       double tol = 1e-12)
+{
+    return gauss_solve(A, b, x, tol);
+}
 
 // 差商求导
 template <class F>
@@ -18,7 +38,7 @@ auto dt(F X, double t = 1, double h = 1e-7)
     return out;
 }
 
-// 雅可比矩阵
+// 雅可比矩阵（数值）
 template <class F>
 Eigen::MatrixXd jacobian(F f, const Eigen::VectorXd &x, double rel = 1e-6)
 {
@@ -56,7 +76,7 @@ Eigen::MatrixXd jacobian(F f, double t, const Eigen::VectorXd &x, double rel = 1
 template <class F, class J>
 Eigen::MatrixXd jacobian_analytic(F f, J jac, const Eigen::VectorXd &x)
 {
-    (void)f;            // 仅用于保证签名和调用点一致，实际不参与计算
+    (void)f; // 仅用于保证签名和调用点一致，实际不参与计算
     return jac(x);
 }
 
@@ -82,9 +102,47 @@ Eigen::MatrixXd rk4_fixed(F f, const Eigen::VectorXd &x0, double t0, double t1, 
     return out;
 }
 
-// 非模板入口（定义在 math.cpp），供跨编译单元调用
-// ------------------------------------------------------------------
+// ============================================================
+// 非线性方程组
+// ============================================================
 using VecFn = std::function<Eigen::VectorXd(const Eigen::VectorXd &)>;
+using MatFn = std::function<Eigen::MatrixXd(const Eigen::VectorXd &)>;
 using TimeVecFn = std::function<Eigen::VectorXd(double, const Eigen::VectorXd &)>;
 
+// 非模板入口（定义在 math.cpp），供跨编译单元调用
 Eigen::MatrixXd numeric_jacobian(const VecFn &f, const Eigen::VectorXd &x, double rel = 1e-6);
+
+// 普通 Newton 法：J dx = -F。
+// 与报告代码一致：max_iter 次迭代，残差小于 tol 即成功；
+// 最后再用 1e-9 的残差阈值兜底。
+bool newton_solve(const VecFn &residual,
+                  const MatFn &jacobian,
+                  Eigen::VectorXd &x,
+                  int max_iter = 100,
+                  double tol = 1e-10);
+
+// ============================================================
+// 二阶判据
+// ============================================================
+enum class SecondOrderType {
+    Minimum,
+    Maximum,
+    Saddle,
+    Inconclusive
+};
+
+struct SecondOrderResult {
+    SecondOrderType type = SecondOrderType::Inconclusive;
+    bool one_dimensional = false; // 是否走了报告代码的一维余子式分支
+    double q = 0.0;               // 一维分支的 d^T H d
+    Eigen::VectorXd eigenvalues;  // 高维分支的 Z^T H Z 特征值
+};
+
+// C: 约束雅可比 (nc x nq)；H: 加权 Hessian L_xx (nq x nq)。
+// 当 nq = nc + 1 且余子式零空间向量非零时，沿用 d^T H d；
+// 否则用零空间基 Z 的约化 Hessian 特征值判定。
+SecondOrderResult second_order_test(const Eigen::MatrixXd &C,
+                                    const Eigen::MatrixXd &H,
+                                    double tol = 1e-9);
+
+const char *to_string(SecondOrderType type);
