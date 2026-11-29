@@ -1,4 +1,4 @@
-# Install script for directory: D:/魏舟/博客博文/studynotes/力学/多体系统动力学/课程报告/Projects_cpp_ninja
+# Install script for directory: D:/Work/MutibodyDynamics_cpp_ninja
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,7 +40,7 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/魏舟/博客博文/studynotes/力学/多体系统动力学/课程报告/Projects_cpp_ninja/build/install_local_manifest.txt"
+  file(WRITE "D:/Work/MutibodyDynamics_cpp_ninja/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -56,6 +56,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/魏舟/博客博文/studynotes/力学/多体系统动力学/课程报告/Projects_cpp_ninja/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "D:/Work/MutibodyDynamics_cpp_ninja/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

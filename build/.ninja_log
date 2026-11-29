@@ -1,4 +1,4 @@
 # ninja log v7
-13	922	8175782135077035	CMakeFiles/main.dir/src/math.cpp.obj	4d009582783e61c1
-5	1622	8175782135001632	CMakeFiles/main.dir/src/main.cpp.obj	a9185595f1cdd00f
-1624	1836	8175782151187475	main.exe	4d7a58ba9021ba41
+34	1320	8176200375026372	CMakeFiles/main.dir/src/math.cpp.obj	6513b2e1c3490f8a
+8	2318	8176200374765226	CMakeFiles/main.dir/src/main.cpp.obj	28a98e18890394d
+2320	2956	8176200397880328	main.exe	dfff1f287641e1c1
