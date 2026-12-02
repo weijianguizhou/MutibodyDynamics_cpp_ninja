@@ -1,5 +1,15 @@
 # 南京理工大学武器系统动力学建模与仿真课程报告配套代码
 
+多体系统动力学课程报告配套 C++ 程序，包含反对称矩阵、四连杆静力学与动力学、方向余弦矩阵、圆锥+圆柱组合体动力学五个部分。
+
+## 程序内容
+
+1. 反对称矩阵：输入三个数，输出对应的反对称矩阵。
+2. 四连杆静力学：Newton 法求全部驻点，用二阶判据判断极小/极大。
+3. 四连杆动力学：指标-1 DAE，固定步长 RK4 积分 10 s。
+4. 方向余弦矩阵：正交性、行列式、特征值、转轴转角和 Rodrigues 公式验证。
+5. 组合体动力学：输入初始位姿和初始速度，固定步长 RK4 积分 2 s。
+
 ## 仓库结构
 
 ```text
@@ -11,36 +21,36 @@ include/
   composite_body.hpp       圆锥+圆柱组合体动力学
 src/
   main.cpp                 程序入口：按顺序运行五道题
-  math/                    高斯消元、Newton、RK4、二阶判据
-  fourbar_statics/         四连杆约束、KKT 残差与雅可比
-  fourbar_dynamics/        四连杆 DAE 与 RK4 积分
-  rotation_matrix/         方向余弦矩阵验证
-  composite_body/          组合体质量特性、质量矩阵与 RK4 积分
+  math/                    gauss_solve、newton_solve、rk4_step、skew_matrix、classify_stationary_point
+  fourbar_statics/         constraint_*、kkt_*、gravity_potential_*、solve_and_print_equilibrium_points
+  fourbar_dynamics/        mass_matrix、generalized_force、solve_dae、simulate_and_write_csv
+  rotation_matrix/         dcm_*、is_orthogonal、rotation_axis/angle、rodrigues_matrix
+  composite_body/          mass_properties、zyx_*、coupling_matrix、rhs、simulate_and_write_csv
 scripts/
-  plot_fourbar_dynamics.py 四连杆结果绘图
-  plot_composite_dynamics.py 组合体结果绘图
+  plot_fourbar_dynamics.py     四连杆结果绘图
+  plot_composite_dynamics.py   组合体结果绘图
 CMakeLists.txt
 ```
 
-每个有算法的函数单独放在一个 `.cpp` 文件中，文件名直接说明函数作用；`main.cpp` 只负责按顺序调用和读取输入。
+每个有算法的函数单独放在一个 `.cpp` 文件中，文件名与函数同名；`main.cpp` 只负责按顺序调用和读取输入。
 
-## 程序内容
+## 代码命名与风格
 
-1. 输入三个数，验证反对称矩阵。
-2. 四连杆静力学：Newton 法求全部驻点，用二阶判据判断极小/极大。
-3. 四连杆动力学：指标-1 DAE，固定步长 RK4 积分 10 s。
-4. 方向余弦矩阵：正交性、行列式、特征值、转轴转角和 Rodrigues 公式验证。
-5. 组合体动力学：输入初始位姿和初始速度，固定步长 RK4 积分 2 s。
+- 函数名不重复模块前缀，模块由目录和头文件区分。
+- 纯计算用名词：`constraint_jacobian`、`mass_matrix`、`kinetic_energy`。
+- 有动作或副作用的保留动词：`solve_dae`、`simulate_and_write_csv`、`print_dcm_checks`。
+- 两个模型共用的同名函数用重载区分：`mass_matrix`、`kinetic_energy`、`gravity_potential_energy`、`total_energy`、`simulate_and_write_csv`。
+- 头文件使用 `Eigen::`/`std::` 全限定；`.cpp` 顶部按实际使用添加定向 `using` 声明，不使用 `using namespace`。
 
 ## 使用工具
 
 `CMake 4.3.2 + Ninja 1.13.2 + clang++ 23.1.6`
 
+依赖库：`Eigen 5.0.0`，默认路径 `D:/libs/eigen-5.0.0`，可通过 `-DEIGEN_DIR=...` 修改。
+
 使用编辑器 `Zed`，配置见 `.zed`。
 
 ![Zed图标](figure/Zed图标.jpg)
-
-依赖库：`Eigen 5.0.0`
 
 ## 构建与运行
 
@@ -50,10 +60,13 @@ cmake --build build
 .\build\main.exe
 ```
 
-`CMakeLists.txt` 默认查找 `clang++`，并默认使用 Release 构建。如果需要换编译器，第一次配置时传入
-`-DCMAKE_CXX_COMPILER=...`，并先清空 `build/`。
+`CMakeLists.txt` 默认查找 `clang++`，并默认使用 Release 构建。如果需要换编译器，第一次配置时传入 `-DCMAKE_CXX_COMPILER=...`，并先清空 `build/`。
 
-运行时会先输入三个数，然后等待四连杆静力学和动力学计算完成；最后输入组合体的 12 个初值：
+运行流程：
+
+1. 输入三个数，验证反对称矩阵。
+2. 程序依次完成四连杆静力学、四连杆动力学和方向余弦矩阵验证。
+3. 输入组合体的 12 个初值：
 
 ```text
 q0  = [x, y, z, theta1, theta2, theta3]        （弧度）
