@@ -16,35 +16,35 @@ struct FourBarParams {
     double g = 9.8;
 };
 
-Eigen::Vector3d compute_fourbar_constraint_vector(
+Eigen::Vector3d constraint_vector(
     const FourBarParams& params,
     const Eigen::VectorXd& q);
 
-Eigen::Matrix<double, 3, 4> compute_fourbar_constraint_jacobian_matrix(
+Eigen::Matrix<double, 3, 4> constraint_jacobian(
     const FourBarParams& params,
     const Eigen::VectorXd& q);
 
-double compute_fourbar_gravity_potential_energy(
+double gravity_potential_energy(
     const FourBarParams& params,
     const Eigen::VectorXd& q);
 
-Eigen::Vector4d compute_fourbar_gravity_potential_gradient(
+Eigen::Vector4d gravity_potential_gradient(
     const FourBarParams& params,
     const Eigen::VectorXd& q);
 
-Eigen::Matrix4d compute_fourbar_weighted_constraint_hessian(
+Eigen::Matrix4d weighted_constraint_hessian(
     const FourBarParams& params,
     const Eigen::VectorXd& q,
     const Eigen::Vector3d& lambda);
 
-std::vector<Eigen::Vector4d> get_fourbar_initial_guess_positions();
+std::vector<Eigen::Vector4d> initial_guess_positions();
 
-Eigen::VectorXd build_fourbar_kkt_residual_vector(
+Eigen::VectorXd kkt_residual(
     const FourBarParams& params,
     const Eigen::VectorXd& z);
 
-Eigen::MatrixXd build_fourbar_kkt_jacobian_matrix(
+Eigen::MatrixXd kkt_jacobian(
     const FourBarParams& params,
     const Eigen::VectorXd& z);
 
-void solve_and_print_fourbar_static_equilibrium_points(const FourBarParams& params);
+void solve_and_print_equilibrium_points(const FourBarParams& params);

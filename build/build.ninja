@@ -49,9 +49,9 @@ cmake_ninja_workdir = D$:/Work/MutibodyDynamics_cpp_ninja/build/
 
 build cmake_object_order_depends_target_main: phony || .
 
-build CMakeFiles/main.dir/src/composite_body/compute_composite_body_coupling_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_coupling_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/coupling_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/coupling_matrix.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_composite_body_coupling_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\coupling_matrix.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -60,9 +60,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_composite_body_coupling_mat
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_composite_body_gravity_potential_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_gravity_potential_energy.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/gravity_potential_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/gravity_potential_energy.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_composite_body_gravity_potential_energy.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\gravity_potential_energy.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -71,9 +71,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_composite_body_gravity_pote
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_composite_body_kinetic_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_kinetic_energy.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/kinetic_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/kinetic_energy.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_composite_body_kinetic_energy.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\kinetic_energy.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -82,9 +82,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_composite_body_kinetic_ener
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_mass_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/mass_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/mass_matrix.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_composite_body_mass_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\mass_matrix.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -93,9 +93,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_matrix.
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_properties.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_mass_properties.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/mass_properties.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/mass_properties.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_composite_body_mass_properties.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\mass_properties.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -104,9 +104,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_propert
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_composite_body_rhs_vector.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_rhs_vector.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/rhs.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/rhs.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_composite_body_rhs_vector.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\rhs.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -115,9 +115,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_composite_body_rhs_vector.c
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_composite_body_total_mechanical_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_total_mechanical_energy.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/simulate_and_write_csv.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/simulate_and_write_csv.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_composite_body_total_mechanical_energy.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\simulate_and_write_csv.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -126,9 +126,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_composite_body_total_mechan
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_zyx_angular_velocity_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/total_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/total_energy.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_zyx_angular_velocity_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\total_energy.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -137,9 +137,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix_derivative.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_zyx_angular_velocity_matrix_derivative.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/zyx_angular_velocity_derivative.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_angular_velocity_derivative.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_zyx_angular_velocity_matrix_derivative.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\zyx_angular_velocity_derivative.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -148,9 +148,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/compute_zyx_direction_cosine_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_zyx_direction_cosine_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/zyx_angular_velocity_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_angular_velocity_matrix.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\compute_zyx_direction_cosine_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\zyx_angular_velocity_matrix.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -159,9 +159,9 @@ build CMakeFiles/main.dir/src/composite_body/compute_zyx_direction_cosine_matrix
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/composite_body/simulate_composite_body_dynamics_and_write_csv.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/simulate_composite_body_dynamics_and_write_csv.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/composite_body/zyx_dcm.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_dcm.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\composite_body\simulate_composite_body_dynamics_and_write_csv.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\composite_body\zyx_dcm.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -170,9 +170,9 @@ build CMakeFiles/main.dir/src/composite_body/simulate_composite_body_dynamics_an
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_acceleration_vector.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_constraint_acceleration_vector.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/constraint_acceleration.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/constraint_acceleration.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\compute_fourbar_constraint_acceleration_vector.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\constraint_acceleration.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -181,9 +181,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_accele
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_norm.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_constraint_norm.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/constraint_norm.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/constraint_norm.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\compute_fourbar_constraint_norm.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\constraint_norm.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -192,9 +192,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_norm.c
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_generalized_force_vector.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_generalized_force_vector.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/generalized_force.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/generalized_force.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\compute_fourbar_generalized_force_vector.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\generalized_force.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -203,9 +203,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_generalized_force
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_kinetic_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_kinetic_energy.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/kinetic_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/kinetic_energy.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\compute_fourbar_kinetic_energy.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\kinetic_energy.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -214,9 +214,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_kinetic_energy.cp
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_mass_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_mass_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/mass_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/mass_matrix.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\compute_fourbar_mass_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\mass_matrix.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -225,9 +225,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_mass_matrix.cpp.o
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_total_mechanical_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_total_mechanical_energy.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/simulate_and_write_csv.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/simulate_and_write_csv.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\compute_fourbar_total_mechanical_energy.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\simulate_and_write_csv.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -236,9 +236,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_total_mechanical_
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/simulate_fourbar_dynamics_and_write_csv.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/simulate_fourbar_dynamics_and_write_csv.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/solve_dae.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/solve_dae.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\simulate_fourbar_dynamics_and_write_csv.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\solve_dae.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -247,9 +247,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/simulate_fourbar_dynamics_and_wri
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_dynamics/solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_dynamics/total_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/total_energy.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_dynamics\total_energy.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -258,9 +258,9 @@ build CMakeFiles/main.dir/src/fourbar_dynamics/solve_fourbar_dae_for_acceleratio
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_jacobian_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/build_fourbar_kkt_jacobian_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/constraint_jacobian.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/constraint_jacobian.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\build_fourbar_kkt_jacobian_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\constraint_jacobian.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -269,9 +269,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_jacobian_matrix.
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_residual_vector.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/build_fourbar_kkt_residual_vector.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/constraint_vector.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/constraint_vector.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\build_fourbar_kkt_residual_vector.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\constraint_vector.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -280,9 +280,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_residual_vector.
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_jacobian_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_constraint_jacobian_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/gravity_potential_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/gravity_potential_energy.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\compute_fourbar_constraint_jacobian_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\gravity_potential_energy.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -291,9 +291,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_jacobia
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_vector.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_constraint_vector.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/gravity_potential_gradient.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/gravity_potential_gradient.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\compute_fourbar_constraint_vector.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\gravity_potential_gradient.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -302,9 +302,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_vector.
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_energy.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_gravity_potential_energy.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/initial_guess_positions.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/initial_guess_positions.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\compute_fourbar_gravity_potential_energy.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\initial_guess_positions.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -313,9 +313,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_gradient.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_gravity_potential_gradient.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/kkt_jacobian.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/kkt_jacobian.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\compute_fourbar_gravity_potential_gradient.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\kkt_jacobian.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -324,9 +324,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_weighted_constraint_hessian.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_weighted_constraint_hessian.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/kkt_residual.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/kkt_residual.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\compute_fourbar_weighted_constraint_hessian.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\kkt_residual.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -335,9 +335,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_weighted_constrain
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/get_fourbar_initial_guess_positions.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/get_fourbar_initial_guess_positions.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/solve_and_print_equilibrium_points.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/solve_and_print_equilibrium_points.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\get_fourbar_initial_guess_positions.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\solve_and_print_equilibrium_points.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -346,9 +346,9 @@ build CMakeFiles/main.dir/src/fourbar_statics/get_fourbar_initial_guess_position
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/fourbar_statics/solve_and_print_fourbar_static_equilibrium_points.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/solve_and_print_fourbar_static_equilibrium_points.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/fourbar_statics/weighted_constraint_hessian.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/weighted_constraint_hessian.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\solve_and_print_fourbar_static_equilibrium_points.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\fourbar_statics\weighted_constraint_hessian.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -368,9 +368,9 @@ build CMakeFiles/main.dir/src/main.cpp.obj: CXX_COMPILER__main_unscanned_Debug D
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/math/advance_state_by_one_rk4_step.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/advance_state_by_one_rk4_step.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/math/classify_stationary_point.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/classify_stationary_point.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\math\advance_state_by_one_rk4_step.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\math\classify_stationary_point.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -379,9 +379,9 @@ build CMakeFiles/main.dir/src/math/advance_state_by_one_rk4_step.cpp.obj: CXX_CO
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/math/classify_stationary_point_by_second_order_criterion.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/classify_stationary_point_by_second_order_criterion.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/math/gauss_solve.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/gauss_solve.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\math\classify_stationary_point_by_second_order_criterion.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\math\gauss_solve.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -390,9 +390,9 @@ build CMakeFiles/main.dir/src/math/classify_stationary_point_by_second_order_cri
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/math/compute_skew_symmetric_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/compute_skew_symmetric_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/math/newton_solve.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/newton_solve.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\math\compute_skew_symmetric_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\math\newton_solve.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -401,9 +401,9 @@ build CMakeFiles/main.dir/src/math/compute_skew_symmetric_matrix.cpp.obj: CXX_CO
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/math/convert_second_order_type_to_string.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/convert_second_order_type_to_string.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/math/rk4_step.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/rk4_step.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\math\convert_second_order_type_to_string.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\math\rk4_step.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -412,9 +412,9 @@ build CMakeFiles/main.dir/src/math/convert_second_order_type_to_string.cpp.obj: 
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/math/solve_linear_system_with_gauss_elimination.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/solve_linear_system_with_gauss_elimination.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/math/skew_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/skew_matrix.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\math\solve_linear_system_with_gauss_elimination.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\math\skew_matrix.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -423,9 +423,9 @@ build CMakeFiles/main.dir/src/math/solve_linear_system_with_gauss_elimination.cp
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/math/solve_nonlinear_system_with_newton_raphson.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/solve_nonlinear_system_with_newton_raphson.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/math/to_string.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/math/to_string.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\math\solve_nonlinear_system_with_newton_raphson.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\math\to_string.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -434,9 +434,9 @@ build CMakeFiles/main.dir/src/math/solve_nonlinear_system_with_newton_raphson.cp
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/rotation_matrix/build_direction_cosine_matrix_from_basis_vectors.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/build_direction_cosine_matrix_from_basis_vectors.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/rotation_matrix/dcm_eigenvalues.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/dcm_eigenvalues.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\build_direction_cosine_matrix_from_basis_vectors.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\dcm_eigenvalues.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -445,9 +445,9 @@ build CMakeFiles/main.dir/src/rotation_matrix/build_direction_cosine_matrix_from
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/rotation_matrix/build_rodrigues_rotation_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/build_rodrigues_rotation_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/rotation_matrix/dcm_from_basis_vectors.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/dcm_from_basis_vectors.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\build_rodrigues_rotation_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\dcm_from_basis_vectors.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -456,9 +456,9 @@ build CMakeFiles/main.dir/src/rotation_matrix/build_rodrigues_rotation_matrix.cp
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/rotation_matrix/check_direction_cosine_matrix_is_orthogonal.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/check_direction_cosine_matrix_is_orthogonal.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/rotation_matrix/is_orthogonal.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/is_orthogonal.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\check_direction_cosine_matrix_is_orthogonal.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\is_orthogonal.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -467,9 +467,9 @@ build CMakeFiles/main.dir/src/rotation_matrix/check_direction_cosine_matrix_is_o
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/rotation_matrix/compute_direction_cosine_matrix_eigenvalues.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/compute_direction_cosine_matrix_eigenvalues.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/rotation_matrix/print_dcm_checks.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/print_dcm_checks.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\compute_direction_cosine_matrix_eigenvalues.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\print_dcm_checks.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -478,9 +478,9 @@ build CMakeFiles/main.dir/src/rotation_matrix/compute_direction_cosine_matrix_ei
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_angle_from_direction_cosine_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/compute_rotation_angle_from_direction_cosine_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/rotation_matrix/rodrigues_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rodrigues_matrix.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\compute_rotation_angle_from_direction_cosine_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\rodrigues_matrix.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -489,9 +489,9 @@ build CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_angle_from_direct
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_axis_from_direction_cosine_matrix.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/compute_rotation_axis_from_direction_cosine_matrix.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/rotation_matrix/rotation_angle.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rotation_angle.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\compute_rotation_axis_from_direction_cosine_matrix.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\rotation_angle.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -500,9 +500,9 @@ build CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_axis_from_directi
   TARGET_PDB = main.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\main.dir
 
-build CMakeFiles/main.dir/src/rotation_matrix/print_direction_cosine_matrix_checks.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/print_direction_cosine_matrix_checks.cpp || cmake_object_order_depends_target_main
+build CMakeFiles/main.dir/src/rotation_matrix/rotation_axis.cpp.obj: CXX_COMPILER__main_unscanned_Debug D$:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rotation_axis.cpp || cmake_object_order_depends_target_main
   CONFIG = Debug
-  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\print_direction_cosine_matrix_checks.cpp.obj.d
+  DEP_FILE = CMakeFiles\main.dir\src\rotation_matrix\rotation_axis.cpp.obj.d
   FLAGS = -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   INCLUDES = -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include
   OBJECT_DIR = CMakeFiles\main.dir
@@ -519,7 +519,7 @@ build CMakeFiles/main.dir/src/rotation_matrix/print_direction_cosine_matrix_chec
 #############################################
 # Link the executable main.exe
 
-build main.exe: CXX_EXECUTABLE_LINKER__main_Debug CMakeFiles/main.dir/src/composite_body/compute_composite_body_coupling_matrix.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_composite_body_gravity_potential_energy.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_composite_body_kinetic_energy.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_matrix.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_properties.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_composite_body_rhs_vector.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_composite_body_total_mechanical_energy.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix_derivative.cpp.obj CMakeFiles/main.dir/src/composite_body/compute_zyx_direction_cosine_matrix.cpp.obj CMakeFiles/main.dir/src/composite_body/simulate_composite_body_dynamics_and_write_csv.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_acceleration_vector.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_norm.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_generalized_force_vector.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_kinetic_energy.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_mass_matrix.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_total_mechanical_energy.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/simulate_fourbar_dynamics_and_write_csv.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_jacobian_matrix.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_residual_vector.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_jacobian_matrix.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_vector.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_energy.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_gradient.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_weighted_constraint_hessian.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/get_fourbar_initial_guess_positions.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/solve_and_print_fourbar_static_equilibrium_points.cpp.obj CMakeFiles/main.dir/src/main.cpp.obj CMakeFiles/main.dir/src/math/advance_state_by_one_rk4_step.cpp.obj CMakeFiles/main.dir/src/math/classify_stationary_point_by_second_order_criterion.cpp.obj CMakeFiles/main.dir/src/math/compute_skew_symmetric_matrix.cpp.obj CMakeFiles/main.dir/src/math/convert_second_order_type_to_string.cpp.obj CMakeFiles/main.dir/src/math/solve_linear_system_with_gauss_elimination.cpp.obj CMakeFiles/main.dir/src/math/solve_nonlinear_system_with_newton_raphson.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/build_direction_cosine_matrix_from_basis_vectors.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/build_rodrigues_rotation_matrix.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/check_direction_cosine_matrix_is_orthogonal.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/compute_direction_cosine_matrix_eigenvalues.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_angle_from_direction_cosine_matrix.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_axis_from_direction_cosine_matrix.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/print_direction_cosine_matrix_checks.cpp.obj
+build main.exe: CXX_EXECUTABLE_LINKER__main_Debug CMakeFiles/main.dir/src/composite_body/coupling_matrix.cpp.obj CMakeFiles/main.dir/src/composite_body/gravity_potential_energy.cpp.obj CMakeFiles/main.dir/src/composite_body/kinetic_energy.cpp.obj CMakeFiles/main.dir/src/composite_body/mass_matrix.cpp.obj CMakeFiles/main.dir/src/composite_body/mass_properties.cpp.obj CMakeFiles/main.dir/src/composite_body/rhs.cpp.obj CMakeFiles/main.dir/src/composite_body/simulate_and_write_csv.cpp.obj CMakeFiles/main.dir/src/composite_body/total_energy.cpp.obj CMakeFiles/main.dir/src/composite_body/zyx_angular_velocity_derivative.cpp.obj CMakeFiles/main.dir/src/composite_body/zyx_angular_velocity_matrix.cpp.obj CMakeFiles/main.dir/src/composite_body/zyx_dcm.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/constraint_acceleration.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/constraint_norm.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/generalized_force.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/kinetic_energy.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/mass_matrix.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/simulate_and_write_csv.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/solve_dae.cpp.obj CMakeFiles/main.dir/src/fourbar_dynamics/total_energy.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/constraint_jacobian.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/constraint_vector.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/gravity_potential_energy.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/gravity_potential_gradient.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/initial_guess_positions.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/kkt_jacobian.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/kkt_residual.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/solve_and_print_equilibrium_points.cpp.obj CMakeFiles/main.dir/src/fourbar_statics/weighted_constraint_hessian.cpp.obj CMakeFiles/main.dir/src/main.cpp.obj CMakeFiles/main.dir/src/math/classify_stationary_point.cpp.obj CMakeFiles/main.dir/src/math/gauss_solve.cpp.obj CMakeFiles/main.dir/src/math/newton_solve.cpp.obj CMakeFiles/main.dir/src/math/rk4_step.cpp.obj CMakeFiles/main.dir/src/math/skew_matrix.cpp.obj CMakeFiles/main.dir/src/math/to_string.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/dcm_eigenvalues.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/dcm_from_basis_vectors.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/is_orthogonal.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/print_dcm_checks.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/rodrigues_matrix.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/rotation_angle.cpp.obj CMakeFiles/main.dir/src/rotation_matrix/rotation_axis.cpp.obj
   CONFIG = Debug
   FLAGS = -O0 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview
   LINK_FLAGS = -Xlinker /subsystem:console -fuse-ld=lld-link

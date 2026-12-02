@@ -14,80 +14,88 @@
 #include "math.hpp"
 #include "rotation_matrix.hpp"
 
+using Eigen::Vector3d;
+using Eigen::VectorXd;
+using std::cin;
+using std::cout;
+using std::fixed;
+using std::setprecision;
+namespace fs = std::filesystem;
+
 int main()
 {
 #ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8);
 #endif
 
-    std::filesystem::create_directories("results");
-    std::cout << std::fixed << std::setprecision(6);
-    std::cout << "多体系统动力学课程报告程序\n";
+    fs::create_directories("results");
+    cout << fixed << setprecision(6);
+    cout << "多体系统动力学课程报告程序\n";
 
-    std::cout << "\n1. 验证反对称矩阵\n";
-    std::cout << "请输入三个数：";
+    cout << "\n1. 验证反对称矩阵\n";
+    cout << "请输入三个数：";
     double a = 0.0;
     double b = 0.0;
     double c = 0.0;
-    if (!(std::cin >> a >> b >> c)) {
-        std::cout << "输入无效。\n";
+    if (!(cin >> a >> b >> c)) {
+        cout << "输入无效。\n";
         return 1;
     }
 
-    const Eigen::Vector3d v(a, b, c);
-    std::cout << "对应的反对称矩阵为：\n"
-              << compute_skew_symmetric_matrix(v) << "\n";
+    const Vector3d v(a, b, c);
+    cout << "对应的反对称矩阵为：\n"
+              << skew_matrix(v) << "\n";
 
-    std::cout << "\n2. 四连杆静力学\n";
+    cout << "\n2. 四连杆静力学\n";
     const FourBarParams fourbar_params;
-    std::cout << "l1=" << fourbar_params.l1
+    cout << "l1=" << fourbar_params.l1
               << ", l2=" << fourbar_params.l2
               << ", l3=" << fourbar_params.l3
               << ", l4=" << fourbar_params.l4
               << ", m1=" << fourbar_params.m1
               << ", m2=" << fourbar_params.m2
               << ", g=" << fourbar_params.g << "\n";
-    solve_and_print_fourbar_static_equilibrium_points(fourbar_params);
+    solve_and_print_equilibrium_points(fourbar_params);
 
-    std::cout << "\n3. 四连杆动力学\n";
-    simulate_fourbar_dynamics_and_write_csv(
+    cout << "\n3. 四连杆动力学\n";
+    simulate_and_write_csv(
         fourbar_params, "results/fourbar_dynamics.csv");
 
-    std::cout << "\n4. 方向余弦矩阵验证\n";
-    print_direction_cosine_matrix_checks();
+    cout << "\n4. 方向余弦矩阵验证\n";
+    print_dcm_checks();
 
-    std::cout << "\n5. 组合体动力学\n";
+    cout << "\n5. 组合体动力学\n";
     const CompositeBodyParams composite_params;
-    std::cout << "H1=" << composite_params.H1
+    cout << "H1=" << composite_params.H1
               << ", H2=" << composite_params.H2
               << ", R=" << composite_params.R
               << ", rho=" << composite_params.rho
               << ", g=" << composite_params.g
               << ", t_end=2 s\n";
 
-    std::cout << "请输入初始位姿 q0 = [x, y, z, theta1, theta2, theta3]（弧度）：";
-    Eigen::VectorXd q0(6);
+    cout << "请输入初始位姿 q0 = [x, y, z, theta1, theta2, theta3]（弧度）：";
+    VectorXd q0(6);
     for (int i = 0; i < 6; ++i) {
-        if (!(std::cin >> q0(i))) {
-            std::cout << "输入无效。\n";
+        if (!(cin >> q0(i))) {
+            cout << "输入无效。\n";
             return 1;
         }
     }
 
-    std::cout << "请输入初始速度 qd0 = [xd, yd, zd, theta1d, theta2d, theta3d]：";
-    Eigen::VectorXd qd0(6);
+    cout << "请输入初始速度 qd0 = [xd, yd, zd, theta1d, theta2d, theta3d]：";
+    VectorXd qd0(6);
     for (int i = 0; i < 6; ++i) {
-        if (!(std::cin >> qd0(i))) {
-            std::cout << "输入无效。\n";
+        if (!(cin >> qd0(i))) {
+            cout << "输入无效。\n";
             return 1;
         }
     }
 
-    Eigen::VectorXd initial_state(12);
+    VectorXd initial_state(12);
     initial_state.head<6>() = q0;
     initial_state.tail<6>() = qd0;
 
-    simulate_composite_body_dynamics_and_write_csv(
+    simulate_and_write_csv(
         composite_params, initial_state, "results/composite_dynamics.csv");
 
     return 0;

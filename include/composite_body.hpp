@@ -21,46 +21,46 @@ struct CompositeBodyProperties {
     double Jz = 0.0;
 };
 
-CompositeBodyProperties compute_composite_body_mass_properties(
+CompositeBodyProperties mass_properties(
     const CompositeBodyParams& params);
 
-Eigen::Matrix3d compute_zyx_direction_cosine_matrix(const Eigen::Vector3d& theta);
+Eigen::Matrix3d zyx_dcm(const Eigen::Vector3d& theta);
 
-Eigen::Matrix3d compute_zyx_angular_velocity_matrix(const Eigen::Vector3d& theta);
+Eigen::Matrix3d zyx_angular_velocity_matrix(const Eigen::Vector3d& theta);
 
-Eigen::Matrix3d compute_zyx_angular_velocity_matrix_derivative(
+Eigen::Matrix3d zyx_angular_velocity_derivative(
     const Eigen::Vector3d& theta,
     const Eigen::Vector3d& theta_dot);
 
-Eigen::Matrix3d compute_composite_body_coupling_matrix(
+Eigen::Matrix3d coupling_matrix(
     const CompositeBodyProperties& properties,
     const Eigen::Vector3d& theta);
 
-Eigen::Matrix<double, 6, 6> compute_composite_body_mass_matrix(
+Eigen::Matrix<double, 6, 6> mass_matrix(
     const CompositeBodyProperties& properties,
     const Eigen::Vector3d& theta);
 
-Eigen::Matrix<double, 6, 1> compute_composite_body_rhs_vector(
+Eigen::Matrix<double, 6, 1> rhs(
     const CompositeBodyParams& params,
     const CompositeBodyProperties& properties,
     const Eigen::Vector3d& theta,
     const Eigen::Vector3d& theta_dot);
 
-double compute_composite_body_kinetic_energy(
+double kinetic_energy(
     const CompositeBodyProperties& properties,
     const Eigen::VectorXd& state);
 
-double compute_composite_body_gravity_potential_energy(
+double gravity_potential_energy(
     const CompositeBodyParams& params,
     const CompositeBodyProperties& properties,
     const Eigen::VectorXd& state);
 
-double compute_composite_body_total_mechanical_energy(
+double total_energy(
     const CompositeBodyParams& params,
     const CompositeBodyProperties& properties,
     const Eigen::VectorXd& state);
 
-void simulate_composite_body_dynamics_and_write_csv(
+void simulate_and_write_csv(
     const CompositeBodyParams& params,
     const Eigen::VectorXd& initial_state,
     const std::string& output_path);

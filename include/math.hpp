@@ -5,15 +5,15 @@
 
 #include <Eigen/Dense>
 
-Eigen::Matrix3d compute_skew_symmetric_matrix(const Eigen::Vector3d& v);
+Eigen::Matrix3d skew_matrix(const Eigen::Vector3d& v);
 
-int solve_linear_system_with_gauss_elimination(
+int gauss_solve(
     const Eigen::MatrixXd& A,
     const Eigen::VectorXd& b,
     Eigen::VectorXd& x,
     double tolerance = 1e-12);
 
-bool solve_nonlinear_system_with_newton_raphson(
+bool newton_solve(
     const std::function<Eigen::VectorXd(const Eigen::VectorXd&)>& residual,
     const std::function<Eigen::MatrixXd(const Eigen::VectorXd&)>& jacobian,
     Eigen::VectorXd& x,
@@ -21,7 +21,7 @@ bool solve_nonlinear_system_with_newton_raphson(
     double step_tolerance = 1e-14,
     int max_iterations = 100);
 
-Eigen::VectorXd advance_state_by_one_rk4_step(
+Eigen::VectorXd rk4_step(
     const std::function<Eigen::VectorXd(double, const Eigen::VectorXd&)>& derivative,
     double t,
     const Eigen::VectorXd& state,
@@ -38,9 +38,9 @@ struct SecondOrderResult {
     double q = 0.0;
 };
 
-SecondOrderResult classify_stationary_point_by_second_order_criterion(
+SecondOrderResult classify_stationary_point(
     const Eigen::MatrixXd& constraint_jacobian,
     const Eigen::MatrixXd& weighted_hessian,
     double tolerance = 1e-9);
 
-std::string convert_second_order_type_to_string(SecondOrderType type);
+std::string to_string(SecondOrderType type);

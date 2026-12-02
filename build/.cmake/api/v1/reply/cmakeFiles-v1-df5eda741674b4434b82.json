@@ -1,0 +1,203 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "D:/Work/MutibodyDynamics_cpp_ninja/src/*.cpp",
+			"paths" : 
+			[
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/coupling_matrix.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/gravity_potential_energy.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/kinetic_energy.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/mass_matrix.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/mass_properties.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/rhs.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/simulate_and_write_csv.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/total_energy.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_angular_velocity_derivative.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_angular_velocity_matrix.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_dcm.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/constraint_acceleration.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/constraint_norm.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/generalized_force.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/kinetic_energy.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/mass_matrix.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/simulate_and_write_csv.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/solve_dae.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/total_energy.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/constraint_jacobian.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/constraint_vector.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/gravity_potential_energy.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/gravity_potential_gradient.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/initial_guess_positions.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/kkt_jacobian.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/kkt_residual.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/solve_and_print_equilibrium_points.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/weighted_constraint_hessian.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/main.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/math/classify_stationary_point.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/math/gauss_solve.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/math/newton_solve.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/math/rk4_step.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/math/skew_matrix.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/math/to_string.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/dcm_eigenvalues.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/dcm_from_basis_vectors.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/is_orthogonal.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/print_dcm_checks.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rodrigues_matrix.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rotation_angle.cpp",
+				"D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rotation_axis.cpp"
+			],
+			"recurse" : true
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.2/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Windows-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.2/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Windows.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Compiler/Clang-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Compiler/Clang.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Windows-Clang-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Windows-Clang.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.2/CMakeRCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeRCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Linker/LLD-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Linker/LLD.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Linker/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Linker/Windows-LLD-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Linker/Windows-LLD.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "D:/program/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Linker/Windows-MSVC.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "D:/Work/MutibodyDynamics_cpp_ninja/build",
+		"source" : "D:/Work/MutibodyDynamics_cpp_ninja"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

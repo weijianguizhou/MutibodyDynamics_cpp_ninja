@@ -1,171 +1,171 @@
 [
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_composite_body_coupling_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_composite_body_coupling_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_coupling_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_composite_body_coupling_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\coupling_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\coupling_matrix.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/coupling_matrix.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/coupling_matrix.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_composite_body_gravity_potential_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_composite_body_gravity_potential_energy.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_gravity_potential_energy.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_composite_body_gravity_potential_energy.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\gravity_potential_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\gravity_potential_energy.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/gravity_potential_energy.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/gravity_potential_energy.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_composite_body_kinetic_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_composite_body_kinetic_energy.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_kinetic_energy.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_composite_body_kinetic_energy.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\kinetic_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\kinetic_energy.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/kinetic_energy.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/kinetic_energy.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_composite_body_mass_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_composite_body_mass_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_mass_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\mass_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\mass_matrix.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/mass_matrix.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/mass_matrix.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_composite_body_mass_properties.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_composite_body_mass_properties.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_mass_properties.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_composite_body_mass_properties.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\mass_properties.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\mass_properties.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/mass_properties.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/mass_properties.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_composite_body_rhs_vector.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_composite_body_rhs_vector.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_rhs_vector.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_composite_body_rhs_vector.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\rhs.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\rhs.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/rhs.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/rhs.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_composite_body_total_mechanical_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_composite_body_total_mechanical_energy.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_composite_body_total_mechanical_energy.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_composite_body_total_mechanical_energy.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\simulate_and_write_csv.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\simulate_and_write_csv.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/simulate_and_write_csv.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/simulate_and_write_csv.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_zyx_angular_velocity_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_zyx_angular_velocity_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_zyx_angular_velocity_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\total_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\total_energy.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/total_energy.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/total_energy.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_zyx_angular_velocity_matrix_derivative.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_zyx_angular_velocity_matrix_derivative.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_zyx_angular_velocity_matrix_derivative.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_zyx_angular_velocity_matrix_derivative.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\zyx_angular_velocity_derivative.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\zyx_angular_velocity_derivative.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_angular_velocity_derivative.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/zyx_angular_velocity_derivative.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\compute_zyx_direction_cosine_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\compute_zyx_direction_cosine_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/compute_zyx_direction_cosine_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/compute_zyx_direction_cosine_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\zyx_angular_velocity_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\zyx_angular_velocity_matrix.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_angular_velocity_matrix.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/zyx_angular_velocity_matrix.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\simulate_composite_body_dynamics_and_write_csv.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\simulate_composite_body_dynamics_and_write_csv.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/simulate_composite_body_dynamics_and_write_csv.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/simulate_composite_body_dynamics_and_write_csv.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\composite_body\\zyx_dcm.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\composite_body\\zyx_dcm.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/composite_body/zyx_dcm.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/composite_body/zyx_dcm.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\compute_fourbar_constraint_acceleration_vector.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\compute_fourbar_constraint_acceleration_vector.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_constraint_acceleration_vector.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_acceleration_vector.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\constraint_acceleration.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\constraint_acceleration.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/constraint_acceleration.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/constraint_acceleration.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\compute_fourbar_constraint_norm.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\compute_fourbar_constraint_norm.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_constraint_norm.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_constraint_norm.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\constraint_norm.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\constraint_norm.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/constraint_norm.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/constraint_norm.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\compute_fourbar_generalized_force_vector.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\compute_fourbar_generalized_force_vector.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_generalized_force_vector.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_generalized_force_vector.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\generalized_force.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\generalized_force.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/generalized_force.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/generalized_force.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\compute_fourbar_kinetic_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\compute_fourbar_kinetic_energy.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_kinetic_energy.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_kinetic_energy.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\kinetic_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\kinetic_energy.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/kinetic_energy.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/kinetic_energy.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\compute_fourbar_mass_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\compute_fourbar_mass_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_mass_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_mass_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\mass_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\mass_matrix.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/mass_matrix.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/mass_matrix.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\compute_fourbar_total_mechanical_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\compute_fourbar_total_mechanical_energy.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/compute_fourbar_total_mechanical_energy.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/compute_fourbar_total_mechanical_energy.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\simulate_and_write_csv.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\simulate_and_write_csv.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/simulate_and_write_csv.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/simulate_and_write_csv.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\simulate_fourbar_dynamics_and_write_csv.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\simulate_fourbar_dynamics_and_write_csv.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/simulate_fourbar_dynamics_and_write_csv.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/simulate_fourbar_dynamics_and_write_csv.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\solve_dae.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\solve_dae.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/solve_dae.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/solve_dae.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/solve_fourbar_dae_for_accelerations_and_constraint_forces.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_dynamics\\total_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_dynamics\\total_energy.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_dynamics/total_energy.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_dynamics/total_energy.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\build_fourbar_kkt_jacobian_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\build_fourbar_kkt_jacobian_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/build_fourbar_kkt_jacobian_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_jacobian_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\constraint_jacobian.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\constraint_jacobian.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/constraint_jacobian.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/constraint_jacobian.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\build_fourbar_kkt_residual_vector.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\build_fourbar_kkt_residual_vector.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/build_fourbar_kkt_residual_vector.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/build_fourbar_kkt_residual_vector.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\constraint_vector.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\constraint_vector.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/constraint_vector.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/constraint_vector.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\compute_fourbar_constraint_jacobian_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\compute_fourbar_constraint_jacobian_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_constraint_jacobian_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_jacobian_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\gravity_potential_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\gravity_potential_energy.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/gravity_potential_energy.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/gravity_potential_energy.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\compute_fourbar_constraint_vector.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\compute_fourbar_constraint_vector.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_constraint_vector.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_constraint_vector.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\gravity_potential_gradient.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\gravity_potential_gradient.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/gravity_potential_gradient.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/gravity_potential_gradient.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\compute_fourbar_gravity_potential_energy.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\compute_fourbar_gravity_potential_energy.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_gravity_potential_energy.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_energy.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\initial_guess_positions.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\initial_guess_positions.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/initial_guess_positions.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/initial_guess_positions.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\compute_fourbar_gravity_potential_gradient.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\compute_fourbar_gravity_potential_gradient.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_gravity_potential_gradient.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_gravity_potential_gradient.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\kkt_jacobian.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\kkt_jacobian.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/kkt_jacobian.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/kkt_jacobian.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\compute_fourbar_weighted_constraint_hessian.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\compute_fourbar_weighted_constraint_hessian.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/compute_fourbar_weighted_constraint_hessian.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/compute_fourbar_weighted_constraint_hessian.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\kkt_residual.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\kkt_residual.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/kkt_residual.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/kkt_residual.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\get_fourbar_initial_guess_positions.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\get_fourbar_initial_guess_positions.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/get_fourbar_initial_guess_positions.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/get_fourbar_initial_guess_positions.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\solve_and_print_equilibrium_points.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\solve_and_print_equilibrium_points.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/solve_and_print_equilibrium_points.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/solve_and_print_equilibrium_points.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\solve_and_print_fourbar_static_equilibrium_points.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\solve_and_print_fourbar_static_equilibrium_points.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/solve_and_print_fourbar_static_equilibrium_points.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/solve_and_print_fourbar_static_equilibrium_points.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\weighted_constraint_hessian.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\weighted_constraint_hessian.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/weighted_constraint_hessian.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/weighted_constraint_hessian.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
@@ -175,80 +175,80 @@
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\advance_state_by_one_rk4_step.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\advance_state_by_one_rk4_step.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/advance_state_by_one_rk4_step.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/advance_state_by_one_rk4_step.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\classify_stationary_point.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\classify_stationary_point.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/classify_stationary_point.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/classify_stationary_point.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\classify_stationary_point_by_second_order_criterion.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\classify_stationary_point_by_second_order_criterion.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/classify_stationary_point_by_second_order_criterion.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/classify_stationary_point_by_second_order_criterion.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\gauss_solve.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\gauss_solve.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/gauss_solve.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/gauss_solve.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\compute_skew_symmetric_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\compute_skew_symmetric_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/compute_skew_symmetric_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/compute_skew_symmetric_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\newton_solve.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\newton_solve.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/newton_solve.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/newton_solve.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\convert_second_order_type_to_string.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\convert_second_order_type_to_string.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/convert_second_order_type_to_string.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/convert_second_order_type_to_string.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\rk4_step.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\rk4_step.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/rk4_step.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/rk4_step.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\solve_linear_system_with_gauss_elimination.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\solve_linear_system_with_gauss_elimination.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/solve_linear_system_with_gauss_elimination.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/solve_linear_system_with_gauss_elimination.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\skew_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\skew_matrix.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/skew_matrix.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/skew_matrix.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\solve_nonlinear_system_with_newton_raphson.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\solve_nonlinear_system_with_newton_raphson.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/solve_nonlinear_system_with_newton_raphson.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/solve_nonlinear_system_with_newton_raphson.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\math\\to_string.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\math\\to_string.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/math/to_string.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/math/to_string.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\build_direction_cosine_matrix_from_basis_vectors.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\build_direction_cosine_matrix_from_basis_vectors.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/build_direction_cosine_matrix_from_basis_vectors.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/build_direction_cosine_matrix_from_basis_vectors.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\dcm_eigenvalues.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\dcm_eigenvalues.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/dcm_eigenvalues.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/dcm_eigenvalues.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\build_rodrigues_rotation_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\build_rodrigues_rotation_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/build_rodrigues_rotation_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/build_rodrigues_rotation_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\dcm_from_basis_vectors.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\dcm_from_basis_vectors.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/dcm_from_basis_vectors.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/dcm_from_basis_vectors.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\check_direction_cosine_matrix_is_orthogonal.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\check_direction_cosine_matrix_is_orthogonal.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/check_direction_cosine_matrix_is_orthogonal.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/check_direction_cosine_matrix_is_orthogonal.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\is_orthogonal.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\is_orthogonal.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/is_orthogonal.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/is_orthogonal.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\compute_direction_cosine_matrix_eigenvalues.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\compute_direction_cosine_matrix_eigenvalues.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/compute_direction_cosine_matrix_eigenvalues.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/compute_direction_cosine_matrix_eigenvalues.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\print_dcm_checks.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\print_dcm_checks.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/print_dcm_checks.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/print_dcm_checks.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\compute_rotation_angle_from_direction_cosine_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\compute_rotation_angle_from_direction_cosine_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/compute_rotation_angle_from_direction_cosine_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_angle_from_direction_cosine_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\rodrigues_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\rodrigues_matrix.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rodrigues_matrix.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/rodrigues_matrix.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\compute_rotation_axis_from_direction_cosine_matrix.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\compute_rotation_axis_from_direction_cosine_matrix.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/compute_rotation_axis_from_direction_cosine_matrix.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/compute_rotation_axis_from_direction_cosine_matrix.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\rotation_angle.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\rotation_angle.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rotation_angle.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/rotation_angle.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\print_direction_cosine_matrix_checks.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\print_direction_cosine_matrix_checks.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/print_direction_cosine_matrix_checks.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/print_direction_cosine_matrix_checks.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\rotation_matrix\\rotation_axis.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\rotation_matrix\\rotation_axis.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/rotation_matrix/rotation_axis.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/rotation_matrix/rotation_axis.cpp.obj"
 }
 ]

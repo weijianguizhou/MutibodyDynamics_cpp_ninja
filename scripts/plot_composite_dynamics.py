@@ -55,5 +55,6 @@ ax.grid(True)
 
 fig.tight_layout()
 output = root / "results" / "composite_dynamics.png"
+fig.show()
 fig.savefig(output, dpi=300)
 print(f"已保存: {output}")
