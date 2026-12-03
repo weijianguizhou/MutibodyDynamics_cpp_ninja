@@ -47,4 +47,9 @@ Eigen::MatrixXd kkt_jacobian(
     const FourBarParams& params,
     const Eigen::VectorXd& z);
 
-void solve_and_print_equilibrium_points(const FourBarParams& params);
+std::vector<Eigen::VectorXd> solve_equilibrium_points(
+    const FourBarParams& params);
+
+void print_equilibrium_points(
+    const FourBarParams& params,
+    const std::vector<Eigen::VectorXd>& solutions);

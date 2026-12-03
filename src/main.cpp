@@ -1,4 +1,3 @@
-#include <filesystem>
 #include <iomanip>
 #include <iostream>
 
@@ -20,7 +19,6 @@ using std::cin;
 using std::cout;
 using std::fixed;
 using std::setprecision;
-namespace fs = std::filesystem;
 
 int main()
 {
@@ -28,19 +26,15 @@ int main()
     SetConsoleOutputCP(CP_UTF8);
 #endif
 
-    fs::create_directories("results");
     cout << fixed << setprecision(6);
-    cout << "多体系统动力学课程报告程序\n";
+    cout << "魏舟的多体系统动力学课程报告程序\n";
 
     cout << "\n1. 验证反对称矩阵\n";
     cout << "请输入三个数：";
     double a = 0.0;
     double b = 0.0;
     double c = 0.0;
-    if (!(cin >> a >> b >> c)) {
-        cout << "输入无效。\n";
-        return 1;
-    }
+    cin>>a>>b>>c;
 
     const Vector3d v(a, b, c);
     cout << "对应的反对称矩阵为：\n"
@@ -55,7 +49,9 @@ int main()
               << ", m1=" << fourbar_params.m1
               << ", m2=" << fourbar_params.m2
               << ", g=" << fourbar_params.g << "\n";
-    solve_and_print_equilibrium_points(fourbar_params);
+    const std::vector<VectorXd> equilibrium_points =
+        solve_equilibrium_points(fourbar_params);
+    print_equilibrium_points(fourbar_params, equilibrium_points);
 
     cout << "\n3. 四连杆动力学\n";
     simulate_and_write_csv(

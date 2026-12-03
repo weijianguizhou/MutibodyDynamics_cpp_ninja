@@ -1,7 +1,5 @@
 #include "fourbar.hpp"
 
-#include <cassert>
-
 using Eigen::Matrix4d;
 using Eigen::Vector3d;
 using Eigen::VectorXd;
@@ -11,7 +9,6 @@ Matrix4d weighted_constraint_hessian(
     const VectorXd& q,
     const Vector3d& lambda)
 {
-    assert(q.size() == 4);
     (void)params;
     (void)q;
 

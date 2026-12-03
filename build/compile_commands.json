@@ -157,9 +157,15 @@
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
-  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\solve_and_print_equilibrium_points.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\solve_and_print_equilibrium_points.cpp",
-  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/solve_and_print_equilibrium_points.cpp",
-  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/solve_and_print_equilibrium_points.cpp.obj"
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\print_equilibrium_points.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\print_equilibrium_points.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/print_equilibrium_points.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/print_equilibrium_points.cpp.obj"
+},
+{
+  "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",
+  "command": "D:\\PROGRA~2\\LLVM\\bin\\CLANG_~1.EXE -ID:/libs/eigen-5.0.0 -ID:/Work/MutibodyDynamics_cpp_ninja/include -O0 -std=c++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o CMakeFiles\\main.dir\\src\\fourbar_statics\\solve_equilibrium_points.cpp.obj -c D:\\Work\\MutibodyDynamics_cpp_ninja\\src\\fourbar_statics\\solve_equilibrium_points.cpp",
+  "file": "D:/Work/MutibodyDynamics_cpp_ninja/src/fourbar_statics/solve_equilibrium_points.cpp",
+  "output": "D:/Work/MutibodyDynamics_cpp_ninja/build/CMakeFiles/main.dir/src/fourbar_statics/solve_equilibrium_points.cpp.obj"
 },
 {
   "directory": "D:/Work/MutibodyDynamics_cpp_ninja/build",

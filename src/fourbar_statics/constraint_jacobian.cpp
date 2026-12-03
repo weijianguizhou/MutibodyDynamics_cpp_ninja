@@ -1,7 +1,5 @@
 #include "fourbar.hpp"
 
-#include <cassert>
-
 using Eigen::Matrix;
 using Eigen::VectorXd;
 
@@ -9,8 +7,6 @@ Matrix<double, 3, 4> constraint_jacobian(
     const FourBarParams& params,
     const VectorXd& q)
 {
-    assert(q.size() == 4);
-
     const double x1 = q(0);
     const double y1 = q(1);
     const double x2 = q(2);

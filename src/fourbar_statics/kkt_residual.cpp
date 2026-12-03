@@ -1,7 +1,5 @@
 #include "fourbar.hpp"
 
-#include <cassert>
-
 using Eigen::Matrix;
 using Eigen::Vector3d;
 using Eigen::Vector4d;
@@ -11,8 +9,6 @@ VectorXd kkt_residual(
     const FourBarParams& params,
     const VectorXd& z)
 {
-    assert(z.size() == 7);
-
     const Vector4d q = z.head<4>();
     const Vector3d lambda = z.tail<3>();
     const Matrix<double, 3, 4> C =

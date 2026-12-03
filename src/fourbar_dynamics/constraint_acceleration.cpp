@@ -1,7 +1,5 @@
 #include "fourbar_dynamics.hpp"
 
-#include <cassert>
-
 using Eigen::Vector3d;
 using Eigen::VectorXd;
 
@@ -9,8 +7,6 @@ Vector3d constraint_acceleration(
     const VectorXd& q,
     const VectorXd& qd)
 {
-    assert(q.size() == 4);
-    assert(qd.size() == 4);
     (void)q;
 
     const double x1d = qd(0);
