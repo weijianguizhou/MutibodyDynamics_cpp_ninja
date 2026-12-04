@@ -7,14 +7,28 @@
 #include "math.hpp"
 
 struct FourBarParams {
-    double l1 = 1.0;
-    double l2 = 1.0;
-    double l3 = 1.2;
-    double l4 = 2.0;
-    double m1 = 1.0;
-    double m2 = 1.0;
-    double g = 9.8;
+    double l1;
+    double l2;
+    double l3;
+    double l4;
+    double m1;
+    double m2;
+    double g;
 };
+
+// 报告第 2、3 节给定的四连杆参数。
+inline FourBarParams report_fourbar_params()
+{
+    FourBarParams params;
+    params.l1 = 1.0;
+    params.l2 = 1.0;
+    params.l3 = 1.2;
+    params.l4 = 2.0;
+    params.m1 = 1.0;
+    params.m2 = 1.0;
+    params.g = 9.8;
+    return params;
+}
 
 Eigen::Vector3d constraint_vector(
     const FourBarParams& params,

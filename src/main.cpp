@@ -11,7 +11,7 @@
 #include "fourbar.hpp"
 #include "fourbar_dynamics.hpp"
 #include "math.hpp"
-#include "rotation_matrix.hpp"
+#include "dcm.hpp"
 
 using Eigen::Vector3d;
 using Eigen::VectorXd;
@@ -41,7 +41,7 @@ int main()
               << skew_matrix(v) << "\n";
 
     cout << "\n2. 四连杆静力学\n";
-    const FourBarParams fourbar_params;
+    const FourBarParams fourbar_params = report_fourbar_params();
     cout << "l1=" << fourbar_params.l1
               << ", l2=" << fourbar_params.l2
               << ", l3=" << fourbar_params.l3
@@ -61,35 +61,16 @@ int main()
     print_dcm_checks();
 
     cout << "\n5. 组合体动力学\n";
-    const CompositeBodyParams composite_params;
+    const CompositeBodyParams composite_params = report_composite_params();
     cout << "H1=" << composite_params.H1
               << ", H2=" << composite_params.H2
               << ", R=" << composite_params.R
               << ", rho=" << composite_params.rho
               << ", g=" << composite_params.g
-              << ", t_end=2 s\n";
+              << ", t_end=" << composite_t_end << " s\n";
+    cout << "采用报告附录给定的初始状态。\n";
 
-    cout << "请输入初始位姿 q0 = [x, y, z, theta1, theta2, theta3]（弧度）：";
-    VectorXd q0(6);
-    for (int i = 0; i < 6; ++i) {
-        if (!(cin >> q0(i))) {
-            cout << "输入无效。\n";
-            return 1;
-        }
-    }
-
-    cout << "请输入初始速度 qd0 = [xd, yd, zd, theta1d, theta2d, theta3d]：";
-    VectorXd qd0(6);
-    for (int i = 0; i < 6; ++i) {
-        if (!(cin >> qd0(i))) {
-            cout << "输入无效。\n";
-            return 1;
-        }
-    }
-
-    VectorXd initial_state(12);
-    initial_state.head<6>() = q0;
-    initial_state.tail<6>() = qd0;
+    const VectorXd initial_state = report_composite_initial_state();
 
     simulate_and_write_csv(
         composite_params, initial_state, "results/composite_dynamics.csv");

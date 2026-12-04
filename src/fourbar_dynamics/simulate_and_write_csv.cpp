@@ -8,6 +8,10 @@
 #include <iostream>
 #include <stdexcept>
 
+#include "math.hpp"
+
+using Eigen::Matrix;
+using Eigen::Matrix4d;
 using Eigen::Vector3d;
 using Eigen::Vector4d;
 using Eigen::VectorXd;
@@ -27,25 +31,30 @@ void simulate_and_write_csv(
     const FourBarParams& params,
     const string& output_path)
 {
-    constexpr double dt = 1e-5;
-    constexpr double t_end = 10.0;
-    constexpr double record_interval = 0.01;
+    constexpr double dt = fourbar_dt;
+    constexpr double t_end = fourbar_t_end;
+    constexpr double record_interval = fourbar_record_interval;
 
     const int steps = static_cast<int>(llround(t_end / dt));
     const int record_every = static_cast<int>(llround(record_interval / dt));
 
-    VectorXd state(8);
-    state << 1.0, 0.0, 1.28, 0.96,
-             0.0, 1.0, 0.96, 0.72;
+    VectorXd state = report_fourbar_initial_state();
 
     const auto derivative = [&params](double, const VectorXd& y) {
         const Vector4d q = y.head<4>();
         const Vector4d qd = y.tail<4>();
 
-        Vector4d qdd;
-        Vector3d lambda;
-        solve_dae(
-            params, q, qd, qdd, lambda);
+        const Matrix4d M = mass_matrix(params);
+        const Vector4d h = generalized_force(params);
+        const Matrix<double, 3, 4> C =
+            constraint_jacobian(params, q);
+        const Vector3d epsilon =
+            constraint_acceleration(q, qd);
+
+        VectorXd qdd;
+        VectorXd lambda;
+        if (solve_dae_system(M, C, h, epsilon, qdd, lambda) != 0)
+            throw runtime_error("四连杆 DAE 求解失败");
 
         VectorXd dydt(8);
         dydt.head<4>() = qd;

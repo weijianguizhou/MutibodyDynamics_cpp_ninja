@@ -13,6 +13,15 @@ int gauss_solve(
     Eigen::VectorXd& x,
     double tolerance = 1e-12);
 
+int solve_dae_system(
+    const Eigen::MatrixXd& mass_matrix,
+    const Eigen::MatrixXd& constraint_jacobian,
+    const Eigen::VectorXd& generalized_force,
+    const Eigen::VectorXd& constraint_acceleration,
+    Eigen::VectorXd& qdd,
+    Eigen::VectorXd& lambda,
+    double tolerance = 1e-12);
+
 bool newton_solve(
     const std::function<Eigen::VectorXd(const Eigen::VectorXd&)>& residual,
     const std::function<Eigen::MatrixXd(const Eigen::VectorXd&)>& jacobian,

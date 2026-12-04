@@ -1,4 +1,4 @@
-#include "rotation_matrix.hpp"
+#include "dcm.hpp"
 
 using Eigen::Matrix3d;
 using Eigen::Vector3d;

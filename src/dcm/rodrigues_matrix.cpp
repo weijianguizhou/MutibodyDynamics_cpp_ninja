@@ -1,4 +1,4 @@
-#include "rotation_matrix.hpp"
+#include "dcm.hpp"
 
 #include <cmath>
 

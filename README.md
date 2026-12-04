@@ -8,7 +8,7 @@
 2. 四连杆静力学：Newton 法求全部驻点，用二阶判据判断极小/极大。
 3. 四连杆动力学：指标-1 DAE，固定步长 RK4 积分 10 s。
 4. 方向余弦矩阵：正交性、行列式、特征值、转轴转角和 Rodrigues 公式验证。
-5. 组合体动力学：输入初始位姿和初始速度，固定步长 RK4 积分 2 s。
+5. 组合体动力学：采用报告附录给定的参数和初始状态，固定步长 RK4 积分 2 s。
 
 ## 仓库结构
 
@@ -17,14 +17,14 @@ include/
   math.hpp                 通用数值函数声明
   fourbar.hpp              四连杆参数、约束、势能与静力学
   fourbar_dynamics.hpp     四连杆动力学
-  rotation_matrix.hpp      方向余弦矩阵与 Rodrigues 公式
+  dcm.hpp                  方向余弦矩阵与 Rodrigues 公式
   composite_body.hpp       圆锥+圆柱组合体动力学
 src/
   main.cpp                 程序入口：按顺序运行五道题
-  math/                    gauss_solve、newton_solve、rk4_step、skew_matrix、classify_stationary_point
-  fourbar_statics/         constraint_*、kkt_*、gravity_potential_*、solve_and_print_equilibrium_points
-  fourbar_dynamics/        mass_matrix、generalized_force、solve_dae、simulate_and_write_csv
-  rotation_matrix/         dcm_*、is_orthogonal、rotation_axis/angle、rodrigues_matrix
+  math/                    gauss_solve、solve_dae_system、newton_solve、rk4_step、skew_matrix、classify_stationary_point
+  fourbar_statics/         constraint_*、kkt_*、gravity_potential_*、solve_equilibrium_points、print_equilibrium_points
+  fourbar_dynamics/        mass_matrix、generalized_force、simulate_and_write_csv
+  dcm/                     dcm_*、is_orthogonal、rotation_axis/angle、rodrigues_matrix
   composite_body/          mass_properties、zyx_*、coupling_matrix、rhs、simulate_and_write_csv
 scripts/
   plot_fourbar_dynamics.py     四连杆结果绘图
@@ -66,20 +66,21 @@ cmake --build build
 
 1. 输入三个数，验证反对称矩阵。
 2. 程序依次完成四连杆静力学、四连杆动力学和方向余弦矩阵验证。
-3. 输入组合体的 12 个初值：
+3. 程序直接采用报告附录的组合体算例参数和初值，不再从键盘读取这 12 个数。
+
+组合体几何与密度固定为 `H1=4`、`H2=3`、`R=1.2`、`rho=1000`、`g=9.8`，
+初始状态固定为
 
 ```text
-q0  = [x, y, z, theta1, theta2, theta3]        （弧度）
-qd0 = [xd, yd, zd, theta1d, theta2d, theta3d]
+q0  = [0, 0, 0, 0.3, 0.4, 0.5]                 （m, rad）
+qd0 = [0.2, -0.1, 0.3, 0.4, -0.2, 0.7]         （m/s, rad/s）
 ```
 
-组合体几何与密度固定为 `H1=4`、`H2=3`、`R=1.2`、`rho=1000`、`g=9.8`，积分时长 2 s。
-当前 `results/composite_dynamics.png` 使用的示例输入是：
+积分时长 2 s。
 
-```text
-q0  = [0, 0, 0, 0.3, 0.4, 0.5]
-qd0 = [0.2, -0.1, 0.3, 0.4, -0.2, 0.7]
-```
+除第 1 项反对称矩阵测试外，程序不再从键盘读取参数。四连杆参数和初值分别定义在
+`include/fourbar.hpp`、`include/fourbar_dynamics.hpp`，组合体参数和初值定义在
+`include/composite_body.hpp`，数值与报告一致。
 
 ZYX 欧拉角在 `theta2 = ±90°` 附近会奇异，输入初值时请避开。
 

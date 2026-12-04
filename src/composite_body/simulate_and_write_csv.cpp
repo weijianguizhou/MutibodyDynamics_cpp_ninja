@@ -31,9 +31,9 @@ void simulate_and_write_csv(
     const VectorXd& initial_state,
     const string& output_path)
 {
-    constexpr double dt = 1e-5;
-    constexpr double t_end = 2.0;
-    constexpr double record_interval = 0.01;
+    constexpr double dt = composite_dt;
+    constexpr double t_end = composite_t_end;
+    constexpr double record_interval = composite_record_interval;
 
     const int steps = static_cast<int>(llround(t_end / dt));
     const int record_every = static_cast<int>(llround(record_interval / dt));

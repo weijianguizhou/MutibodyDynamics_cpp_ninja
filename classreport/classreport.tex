@@ -1,0 +1,962 @@
+% !TeX program = xelatex
+\documentclass[fontset=windows,12pt,a4paper,oneside]{ctexart}
+
+\newcommand{\coursename}{武器系统动力学建模与仿真}
+\newcommand{\reportterm}{2026-2027-1}
+\newcommand{\studentname}{魏舟}
+\newcommand{\studentid}{924101760633}
+\usepackage[fontsize=14pt]{fontsize}
+\usepackage[margin=2.54cm,headheight=14pt,headsep=0pt,footskip=19pt]{geometry}
+\setmainfont{Times New Roman}
+\setCJKmainfont[AutoFakeBold=2.9,ItalicFont=KaiTi]{SimSun}
+\setCJKfamilyfont{zhsong}[AutoFakeBold=2.9]{SimSun}
+\linespread{1.15}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{4.65pt}
+\setlength{\topskip}{18.2pt}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs,array,multirow}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup{font=normalsize,justification=centering,skip=6pt}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,angles,quotes}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage[colorlinks,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\allowdisplaybreaks
+
+\newcommand{\bA}{\boldsymbol{A}}
+\newcommand{\bB}{\boldsymbol{B}}
+\newcommand{\bC}{\boldsymbol{C}}
+\newcommand{\bD}{\boldsymbol{D}}
+\newcommand{\bF}{\boldsymbol{F}}
+\newcommand{\bPhi}{\boldsymbol{\Phi}}
+\newcommand{\bH}{\boldsymbol{H}}
+\newcommand{\bI}{\boldsymbol{I}}
+\newcommand{\bJ}{\boldsymbol{J}}
+\newcommand{\bL}{\boldsymbol{L}}
+\newcommand{\bM}{\boldsymbol{M}}
+\newcommand{\bn}{\boldsymbol{n}}
+\newcommand{\bQ}{\boldsymbol{Q}}
+\newcommand{\bR}{\boldsymbol{R}}
+\newcommand{\bV}{\boldsymbol{V}}
+\newcommand{\bT}{\boldsymbol{T}}
+\newcommand{\bc}{\boldsymbol{c}}
+\newcommand{\bd}{\boldsymbol{d}}
+\newcommand{\bg}{\boldsymbol{g}}
+\newcommand{\bh}{\boldsymbol{h}}
+\newcommand{\bl}{\boldsymbol{l}}
+\newcommand{\bq}{\boldsymbol{q}}
+\newcommand{\br}{\boldsymbol{r}}
+\newcommand{\bv}{\boldsymbol{v}}
+\newcommand{\bx}{\boldsymbol{x}}
+\newcommand{\bz}{\boldsymbol{z}}
+\newcommand{\bth}{\boldsymbol{\theta}}
+\newcommand{\bom}{\boldsymbol{\omega}}
+\newcommand{\bal}{\boldsymbol{\alpha}}
+\newcommand{\blam}{\boldsymbol{\lambda}}
+\newcommand{\bzero}{\boldsymbol{0}}
+\newcommand{\be}{\boldsymbol{e}}
+\newcommand{\skewm}[1]{\tilde{\boldsymbol{#1}}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\abs}[1]{\left\lvert #1\right\rvert}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\rmfamily\fontsize{10.6}{12}\selectfont\thepage}
+\ctexset{
+	section/name = {},
+	section/number = \arabic{section},
+	section/format = \raggedright\normalfont\fontsize{14}{19.3}\selectfont,
+	section/aftername = .\hspace{0.54em},
+	section/beforeskip = 0pt,
+	section/afterskip = 0pt,
+	section/indent = 0pt,
+	section/hang = true,
+	section/afterindent = false,
+	subsection/name = {},
+	subsection/number = \arabic{section}.\arabic{subsection},
+	subsection/format = \raggedright\normalfont\bfseries\fontsize{14}{19.3}\selectfont,
+	subsection/aftername = .\hspace{0.54em},
+	subsection/beforeskip = 8pt,
+	subsection/afterskip = 4pt,
+	subsection/indent = 0pt,
+	subsection/afterindent = false,
+}
+\newenvironment{solution}[1][解]{%
+	\par\noindent{\bfseries\songti #1：}\hspace{0.3em}\ignorespaces
+}{\par}
+
+\newcommand{\placeholder}[1]{\textcolor{gray}{\itshape #1}}
+
+\begin{document}
+\begin{titlepage}
+	\thispagestyle{empty}
+	\begin{tikzpicture}[remember picture,overlay,every node/.style={inner sep=0pt}]
+		\node[anchor=center] at ([yshift=-4.735cm]current page.north)
+		{\includegraphics[width=4.294cm]{figures/njust-logo.jpeg}};
+		\node[anchor=center,font=\songti\bfseries\fontsize{26.2}{26.2}\selectfont]
+		at ([xshift=0.254cm,yshift=-8.865cm]current page.north) {《\coursename》};
+		\node[anchor=center,font=\songti\bfseries\fontsize{26.2}{26.2}\selectfont]
+		at ([yshift=-10.5265cm]current page.north) {课程报告};
+		\node[anchor=west,font=\songti\bfseries\fontsize{24.1}{24.1}\selectfont]
+		at ([xshift=5.024cm,yshift=-21.256cm]current page.north west)
+		{\makebox[4em][l]{学年学期}：\reportterm};
+		\node[anchor=west,font=\songti\bfseries\fontsize{24.1}{24.1}\selectfont]
+		at ([xshift=5.024cm,yshift=-22.907cm]current page.north west)
+		{\makebox[4em][l]{姓\hfill 名}：\studentname};
+		\node[anchor=west,font=\songti\bfseries\fontsize{24.1}{24.1}\selectfont]
+		at ([xshift=5.024cm,yshift=-24.558cm]current page.north west)
+		{\makebox[4em][l]{学\hfill 号}：\studentid};
+	\end{tikzpicture}
+\end{titlepage}
+
+% ============================================================
+% 正文
+% ============================================================
+\pagenumbering{arabic}
+
+% ============================================================
+\section{讲义1.5小节习题1}
+\textbf{题目：}
+如下图~\ref{fig:fourbar}所示为一平面四连杆机构。$OXY$ 为固定参考坐标系；四根杆的长度分别记为 $l_1$、$l_2$、$l_3$ 和 $l_4$；杆 $4$ 固定且与 $X$ 轴共线；不计四根杆的质量，两质点的质量分别记为 $m_1$ 和 $m_2$；重力加速度方向竖直向下 (即 $Y$ 轴负方向)，其沿 $Y$ 轴正向的投影记为$g$。利用第一章章介绍的广义变分原理推导四连杆机构处于重力势能极小值点时两质点的直角坐标 $(x_1, y_1)$ 和$(x_2, y_2)$ 满足的等式方程。
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.75\linewidth]{figures/平面二质点四连杆.jpg}
+	\caption{平面二质点四连杆结构}
+	\label{fig:fourbar}
+\end{figure}
+
+\textbf{解答：}取广义坐标和两质点的位置坐标列阵：
+\begin{equation*}
+	\bq=\begin{bmatrix}x_1\\y_1\\x_2\\y_2\end{bmatrix},
+	\qquad
+	\br_1=\begin{bmatrix}x_1\\y_1\end{bmatrix},
+	\qquad
+	\br_2=\begin{bmatrix}x_2\\y_2\end{bmatrix}.
+\end{equation*}
+满足的约束可写为
+\begin{equation}
+	\bc(\bq)=
+	\begin{bmatrix}
+		x_1^2+y_1^2-l_1^2             \\
+		(x_2-x_1)^2+(y_2-y_1)^2-l_2^2 \\
+		(x_2-l_4)^2+y_2^2-l_3^2
+	\end{bmatrix}
+	=\bzero .
+	\label{eq:c-fourbar}
+\end{equation}
+对 $\bq$ 求偏导，得约束雅可比矩阵
+\begin{equation}
+	\bc_{\bq}(\bq)=\frac{\partial\bc}{\partial\bq}=
+	\begin{bmatrix}
+		2x_1       & 2y_1       & 0          & 0          \\
+		2(x_1-x_2) & 2(y_1-y_2) & 2(x_2-x_1) & 2(y_2-y_1) \\
+		0          & 0          & 2(x_2-l_4) & 2y_2
+	\end{bmatrix}.
+	\label{eq:C-fourbar}
+\end{equation}
+在一般位形下 $\bc$ 行满秩，$\rank(\bc)=3$，故四连杆机构只有一个自由度；式
+\eqref{eq:c-fourbar} 的三条约束相互独立。
+
+$y$ 轴竖直向上，重力加速度大小为 $g=9.8\,\mathrm{m/s^2}$，其列阵为
+\begin{equation*}
+	\bg=\begin{bmatrix}0\\-g\end{bmatrix}.
+\end{equation*}
+系统的重力势能为
+\begin{equation*}
+	V=-m_1\bg^{\mathrm{T}}\br_1-m_2\bg^{\mathrm{T}}\br_2
+	=m_1gy_1+m_2gy_2.
+\end{equation*}
+于是
+\begin{equation}
+	V_{\bq}=\frac{\partial V}{\partial\bq}
+	=\begin{bmatrix}0&m_1g&0&m_2g\end{bmatrix}.
+	\label{eq:Vq-fourbar}
+\end{equation}
+
+平衡时，势能取驻值且约束成立，故
+\begin{equation}
+	\begin{cases}
+		V_{\bq}^{\mathrm{T}}(\bq)+\bc_{\bq}^{\mathrm{T}}(\bq)\blam=\bzero, \\[2pt]
+		\bc(\bq)=\bzero,
+	\end{cases}
+	\label{eq:equilibrium-fourbar}
+\end{equation}
+其中 $\blam=[\lambda_1,\lambda_2,\lambda_3]^{\mathrm{T}}$ 为 Lagrange 乘子列阵。
+将式~\eqref{eq:Vq-fourbar}、\eqref{eq:C-fourbar} 代入式~\eqref{eq:equilibrium-fourbar}.
+
+程序代码见 \texttt{src/fourbar\_statics/}。
+\newpage
+
+
+% ============================================================
+\section{讲义1.5小节习题4}
+\label{sec:statics-num}
+
+\textbf{题目：}针对图~\ref{fig:fourbar}中的四连杆机构，取 $l_1=l_2=1.0\,\mathrm{m}$，$l_3=1.2\,\mathrm{m}$，$l_4=2.0\,\mathrm{m}$，$m_1=m_2=1.0\,\mathrm{kg}$，重力加速度大小 $g=9.8\,\mathrm{m\cdot s^{-2}}$（方向竖直向下），编写数值计算程序，求解重力势能取极小值时两质点的直角坐标 $(x_1, y_1)$ 和 $(x_2, y_2)$ 满足的等式方程，并判定等式方程的解是否为重力势能极小值点。
+
+\textbf{解答：}取未知量
+\begin{equation*}
+	\bz=\begin{bmatrix}x_1&y_1&x_2&y_2&\lambda_1&\lambda_2&\lambda_3\end{bmatrix}^{\mathrm{T}}
+	\in\mathbb{R}^7,
+\end{equation*}
+将式~\eqref{eq:equilibrium-fourbar} 写成
+\begin{equation*}
+	\bF(\bz)=
+	\begin{bmatrix}
+		V_{\bq}^{\mathrm{T}}(\bq)+\bc_{\bq}^{\mathrm{T}}(\bq)\blam \\
+		\bc(\bq)
+	\end{bmatrix}
+	=\bzero .
+\end{equation*}
+其 Jacobian 矩阵为
+\begin{equation*}
+	\bF_{\bz}(\bz)=
+	\begin{bmatrix}
+		\bH_V(\bq)+\displaystyle\sum_{k=1}^{3}\lambda_k\bH_{c_k}(\bq) & \bc_{\bq}^{\mathrm{T}}(\bq) \\[6pt]
+		\bc_{\bq}(\bq)                                                & \bzero_{3\times3}
+	\end{bmatrix},
+\end{equation*}
+其中 $\bH_V(\bq)=\partial^2V/\partial\bq^2$ 为势能 $V$ 关于 $\bq$ 的
+Hessian 矩阵；由于 $V=m_1gy_1+m_2gy_2$ 是 $\bq$ 的线性函数，故
+$\bH_V(\bq)=\bzero_{4\times4}$。$\bH_{c_k}(\bq)=\partial^2c_k/\partial\bq^2$
+为第 $k$ 个约束函数的 Hessian 矩阵，而
+\begin{equation*}
+	\sum_{k=1}^{3}\lambda_k\bH_{c_k}(\bq)
+	=2\begin{bmatrix}
+		\lambda_1+\lambda_2 & 0                   & -\lambda_2          & 0                   \\
+		0                   & \lambda_1+\lambda_2 & 0                   & -\lambda_2          \\
+		-\lambda_2          & 0                   & \lambda_2+\lambda_3 & 0                   \\
+		0                   & -\lambda_2          & 0                   & \lambda_2+\lambda_3
+	\end{bmatrix}.
+\end{equation*}
+Newton--Raphson 迭代为
+\begin{equation*}
+	\bz^{(k+1)}=\bz^{(k)}-\bF_{\bz}^{-1}\!\left(\bz^{(k)}\right)\bF\!\left(\bz^{(k)}\right),
+	\qquad k=0,1,2,\dots
+\end{equation*}
+每一步的线性方程组
+\begin{equation*}
+	\bF_{\bz}\!\left(\bz^{(k)}\right)\Delta\bz^{(k)}=-\bF\!\left(\bz^{(k)}\right)
+\end{equation*}
+用带列主元的高斯消元法求解，再令 $\bz^{(k+1)}=\bz^{(k)}+\Delta\bz^{(k)}$。
+程序中以 $\norm{\bF}<10^{-10}$ 或 $\norm{\Delta\bz}<10^{-14}$ 作为收敛判据。
+
+为获得全部驻点，取四组初值（表~\ref{tab:guesses}），$\blam$ 的初值均取
+$[1,1,1]^{\mathrm{T}}$；收敛后按 $\norm{\bz_i-\bz_j}<10^{-6}$ 去重。
+
+\begin{table}[H]
+	\centering
+	\caption{Newton--Raphson 迭代的四组初值（单位：m）}
+	\label{tab:guesses}
+	\begin{tabular}{ccccc}
+		\toprule
+		初值 & $x_1$ & $y_1$  & $x_2$ & $y_2$  \\
+		\midrule
+		1  & 0.5   & 0.9    & 1.4   & 1.0    \\
+		2  & 0.5   & $-0.9$ & 1.4   & $-1.0$ \\
+		3  & 0.3   & 1.0    & 1.1   & 1.1    \\
+		4  & 0.3   & $-1.0$ & 1.1   & $-1.1$ \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+
+取题目给定参数，并记重力加速度大小为 $g=9.8\,\mathrm{m/s^2}$
+（其沿 $Y$ 轴正向的投影为 $-g$）
+\begin{equation*}
+	\begin{aligned}
+		l_1 & =l_2=1.0\,\mathrm{m},\quad l_3=1.2\,\mathrm{m},\quad l_4=2.0\,\mathrm{m}, \\
+		m_1 & =m_2=1.0\,\mathrm{kg},\quad g=9.8\,\mathrm{m/s^2}.
+	\end{aligned}
+\end{equation*}
+四组初值经迭代后收敛到两个不同的驻点，结果列于表~\ref{tab:fourbar-q}
+。两个驻点关于 $x$ 轴对称，分别对应四连杆机构的两种位形。
+
+\begin{table}[H]
+	\centering
+	\caption{两个驻点的直角坐标（单位：m）}
+	\label{tab:fourbar-q}
+	\small
+	\begin{tabular}{lcccc}
+		\toprule
+		解         & $x_1$    & $y_1$       & $x_2$    & $y_2$       \\
+		\midrule
+		1（$V$ 极小） & 0.429506 & $-0.903064$ & 1.418683 & $-1.049795$ \\
+		2（$V$ 极大） & 0.429506 & $0.903064$  & 1.418683 & $1.049795$  \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+数值计算程序见 \texttt{src/fourbar\_statics/}，Newton 迭代与高斯消元见
+\texttt{src/math/}。
+\newpage
+% ============================================================
+\section{讲义3.4小节习题1}
+\label{sec:dynamics}
+
+
+仍取 $\bq=[x_1,y_1,x_2,y_2]^{\mathrm{T}}$，两质点的位置和位置雅可比分别为
+\begin{equation*}
+	\br_1=\begin{bmatrix}x_1\\y_1\end{bmatrix},\quad
+	\br_2=\begin{bmatrix}x_2\\y_2\end{bmatrix},\quad
+	\br_{1,\bq}=\begin{bmatrix}1&0&0&0\\0&1&0&0\end{bmatrix},\quad
+	\br_{2,\bq}=\begin{bmatrix}0&0&1&0\\0&0&0&1\end{bmatrix}.
+\end{equation*}
+系统的广义质量矩阵为
+\begin{align*}
+	\bM
+	 & =m_1\br_{1,\bq}^{\mathrm{T}}\br_{1,\bq}
+	+m_2\br_{2,\bq}^{\mathrm{T}}\br_{2,\bq}\\
+	 & =m_1\begin{bmatrix}1&0\\0&1\\0&0\\0&0\end{bmatrix}
+	\begin{bmatrix}1&0&0&0\\0&1&0&0\end{bmatrix}
+	+m_2\begin{bmatrix}0&0\\0&0\\1&0\\0&1\end{bmatrix}
+	\begin{bmatrix}0&0&1&0\\0&0&0&1\end{bmatrix}\\
+	 & =\begin{bmatrix}
+		    m_1 & 0   & 0   & 0   \\
+		    0   & m_1 & 0   & 0   \\
+		    0   & 0   & m_2 & 0   \\
+		    0   & 0   & 0   & m_2
+	    \end{bmatrix}.
+\end{align*}
+约束方程和约束雅可比仍为式~\eqref{eq:c-fourbar}、\eqref{eq:C-fourbar}。
+
+系统的动能为
+\begin{equation*}
+	T=\frac{1}{2}\dot{\bq}^{\mathrm{T}}\bM\dot{\bq}
+	=\frac{1}{2}\left(m_1\dot{x}_1^2+m_1\dot{y}_1^2+m_2\dot{x}_2^2+m_2\dot{y}_2^2\right).
+\end{equation*}
+由于 $\bM$ 为常数矩阵，$\dot{\bM}=\bzero$，且 $T$ 不显含 $\bq$，故
+\begin{equation*}
+	T_{\bq}=\frac{\partial T}{\partial\bq}=\bzero.
+\end{equation*}
+取 $y$ 轴竖直向上、$g=9.8\,\mathrm{m/s^2}$，重力势能为
+\begin{equation*}
+	V=m_1gy_1+m_2gy_2,
+\end{equation*}
+广义力为
+\begin{equation*}
+	\bQ=-V_{\bq}^{\mathrm{T}}
+	=\begin{bmatrix}0&-m_1g&0&-m_2g\end{bmatrix}^{\mathrm{T}}.
+\end{equation*}
+于是
+\begin{equation*}
+	\bh=\bQ-\dot{\bM}\dot{\bq}+T_{\bq}^{\mathrm{T}}
+	=\begin{bmatrix}0&-m_1g&0&-m_2g\end{bmatrix}^{\mathrm{T}}.
+\end{equation*}
+
+对约束方程求二阶导数：
+\begin{equation*}
+	\bc_{\bq}\ddot{\bq}+\dot{\bc}_{\bq}\dot{\bq}=\bzero,
+	\qquad
+	\dot{\bc}_{\bq}\dot{\bq}=
+	\begin{bmatrix}
+		2\left(\dot{x}_1^2+\dot{y}_1^2\right)                         \\
+		2\left[(\dot{x}_1-\dot{x}_2)^2+(\dot{y}_1-\dot{y}_2)^2\right] \\
+		2\left(\dot{x}_2^2+\dot{y}_2^2\right)
+	\end{bmatrix},
+\end{equation*}
+故约束加速度右端项为
+\begin{equation*}
+	\boldsymbol{\varepsilon}
+	=-\dot{\bc}_{\bq}\dot{\bq}
+	=\begin{bmatrix}
+		-2\left(\dot{x}_1^2+\dot{y}_1^2\right)                         \\
+		-2\left[(\dot{x}_1-\dot{x}_2)^2+(\dot{y}_1-\dot{y}_2)^2\right] \\
+		-2\left(\dot{x}_2^2+\dot{y}_2^2\right)
+	\end{bmatrix}.
+\end{equation*}
+将动力学方程 $\bM\ddot{\bq}+\bc_{\bq}^{\mathrm{T}}\blam=\bh$ 与约束加速度方程联立，
+得 $7\times7$ 的指标-1 微分代数方程
+\begin{equation*}
+	\begin{bmatrix}
+		\bM       & \bc_{\bq}^{\mathrm{T}} \\
+		\bc_{\bq} & \bzero_{3\times3}
+	\end{bmatrix}
+	\begin{bmatrix}\ddot{\bq}\\ \blam\end{bmatrix}
+	=
+	\begin{bmatrix}\bh\\ \boldsymbol{\varepsilon}\end{bmatrix}.
+\end{equation*}
+
+取参数
+\begin{equation*}
+	\begin{aligned}
+		l_1 & =l_2=1.000\,\mathrm{m},\quad l_3=1.200\,\mathrm{m},\quad l_4=2.000\,\mathrm{m}, \\
+		m_1 & =m_2=1.000\,\mathrm{kg},\quad g=9.800\,\mathrm{m/s^2}.
+	\end{aligned}
+\end{equation*}
+初始广义坐标和广义速度取为
+\begin{equation*}
+	\bq_0=\begin{bmatrix}1.000&0&1.280&0.960\end{bmatrix}^{\mathrm{T}}\mathrm{m},
+	\qquad
+	\dot{\bq}_0=\begin{bmatrix}0&1.000&0.960&0.720\end{bmatrix}^{\mathrm{T}}\mathrm{m/s}.
+\end{equation*}
+可直接验证
+\begin{align*}
+	\bc(\bq_0)                  & =
+	\begin{bmatrix}1^2+0^2-1\\ (1.28-1)^2+0.96^2-1\\ (1.28-2)^2+0.96^2-1.2^2\end{bmatrix}
+	=\begin{bmatrix}0\\0\\0\end{bmatrix}, \\
+	\bc_{\bq}(\bq_0)\dot{\bq}_0 & =
+	\begin{bmatrix}0\\0\\0\end{bmatrix},
+\end{align*}
+初始机械能为
+\begin{equation*}
+	\begin{aligned}
+		E_0 & =T_0+V_0
+		=\frac{1}{2}\left(1^2+0.96^2+0.72^2\right)+9.8\times0.96 \\
+		    & =1.22+9.408=10.628\,\mathrm{J}.
+	\end{aligned}
+\end{equation*}
+
+积分方法取固定步长四阶 Runge--Kutta（RK4），步长 $\Delta t=10^{-5}\,\mathrm{s}$，积分区间为 $0\le t\le10\,\mathrm{s}$，每 $0.01\,\mathrm{s}$ 记录一次结果，共 $10^6$ 个积分步、$1001$ 个记录点。数值结果列于表~\ref{tab:fourbar-dyn}，
+时间响应曲线见图~\ref{fig:fourbar-output}。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1.0\linewidth]{figures/output.png}
+	\caption{四连杆动力学仿真结果：\\(a) 广义坐标；(b) 广义速度；\\
+		(c) 机械能漂移 $E-E_0$；(d) 约束违约量 $\norm{\bc}_2$（半对数坐标）}
+	\label{fig:fourbar-output}
+\end{figure}
+
+图~\ref{fig:fourbar-output}(a)(b) 表明，两质点围绕各自的平衡位置往复运动，
+广义坐标和广义速度均保持光滑；图~\ref{fig:fourbar-output}(c) 中机械能漂移
+的最大值约为 $9.79\times10^{-12}\,\mathrm{J}$，相对漂移约 $9.21\times10^{-13}$；
+图~\ref{fig:fourbar-output}(d) 中约束违约量最大值约为 $3.32\times10^{-12}$，
+末端约为 $3.32\times10^{-12}$，没有明显增长。这说明指标-1 DAE 直接求解
+配合固定步长 RK4（$\Delta t=10^{-5}\,\mathrm{s}$），在 $10\,\mathrm{s}$
+的仿真时长内能较好地保持能量和约束。
+
+\begin{table}[H]
+	\centering
+	\small
+	\caption{四连杆动力学仿真结果}
+	\label{tab:fourbar-dyn}
+	\begin{tabular}{lcc}
+		\toprule
+		项目       & 符号                    & 数值                                  \\
+		\midrule
+		初始机械能    & $E_0$                 & $10.628000\ \mathrm{J}$              \\
+		机械能最大漂移  & $\max\abs{E-E_0}$     & $9.785950\times10^{-12}\ \mathrm{J}$ \\
+		机械能相对漂移  & $\max\abs{E-E_0}/E_0$ & $9.207706\times10^{-13}$             \\
+		约束违约量最大值 & $\max\norm{\bc}_2$    & $3.324157\times10^{-12}$             \\
+		约束违约量末端值 & $\norm{\bc(t_f)}_2$   & $3.324104\times10^{-12}$             \\
+		积分步长/记录间隔 & $\Delta t$ / ---      & $10^{-5}\ \mathrm{s}$ / $0.01\ \mathrm{s}$ \\
+		记录点数/积分步数 & ---                   & $1001$ / $10^6$                      \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+第 3 节程序代码见 \texttt{src/fourbar\_dynamics/}，其中指标-1 DAE 求解与
+RK4 步进分别见 \path{src/math/solve_dae_system.cpp} 和
+\path{src/math/rk4_step.cpp}。
+\newpage
+
+% ============================================================
+\section{讲义4.3小节习题1}
+\label{sec:rotation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\linewidth]{figures/坐标系相对方位算例.jpg}
+  \caption{坐标系相对方位}
+  \label{fig:dcm}
+\end{figure}
+
+
+设 $i$、$j$ 两个直角坐标系的基矢量分别为
+$\{\be_{ix},\be_{iy},\be_{iz}\}$ 和 $\{\be_{jx},\be_{jy},\be_{jz}\}$。
+
+由图  的方位关系
+\begin{equation*}
+	\be_{jx}=\be_{iy},\qquad
+	\be_{jy}=\be_{iz},\qquad
+	\be_{jz}=\be_{ix},
+\end{equation*}
+立即得到
+\begin{equation}
+	\bA_{ij}=
+	\begin{bmatrix}
+		0 & 0 & 1 \\
+		1 & 0 & 0 \\
+		0 & 1 & 0
+	\end{bmatrix}.
+	\label{eq:Aij}
+\end{equation}
+
+
+直接计算可得
+\begin{equation*}
+	\bA_{ij}^{\mathrm{T}}\bA_{ij}=\bI,\qquad
+	\det\bA_{ij}=1,
+\end{equation*}
+故 $\bA_{ij}$ 是正交矩阵。进一步
+\begin{equation*}
+	\bA_{ij}^2=
+	\begin{bmatrix}
+		0 & 1 & 0 \\
+		0 & 0 & 1 \\
+		1 & 0 & 0
+	\end{bmatrix}
+	=\bA_{ij}^{\mathrm{T}},\qquad
+	\bA_{ij}^3=\bA_{ij}\bA_{ij}^2=\bI.
+\end{equation*}
+
+特征多项式为
+\begin{equation*}
+	\det(\lambda\bI-\bA_{ij})
+	=\lambda^3-1
+	=(\lambda-1)(\lambda^2+\lambda+1),
+\end{equation*}
+故特征值为
+\begin{equation*}
+	\lambda_1=1,\qquad
+	\lambda_{2,3}=-\frac{1}{2}\pm\mathrm{i}\frac{\sqrt3}{2}.
+\end{equation*}
+对应于 $\lambda_1=1$ 的特征向量满足 $(\bI-\bA_{ij})\bn=\bzero$，即
+\begin{equation*}
+	n_1-n_3=0,\qquad -n_1+n_2=0,\qquad -n_2+n_3=0,
+\end{equation*}
+故
+\begin{equation}
+	\bn=\frac{1}{\sqrt3}\begin{bmatrix}1&1&1\end{bmatrix}^{\mathrm{T}}.
+	\label{eq:axis}
+\end{equation}
+另外两个特征向量为复向量，对应旋转平面内的两个复方向，这里不再展开。
+
+
+矩阵的迹为
+\begin{equation*}
+	\tr\bA_{ij}=a_{11}+a_{22}+a_{33}=0.
+\end{equation*}
+由轴角公式
+\begin{equation*}
+	\cos\theta=\frac{\tr\bA_{ij}-1}{2}=-\frac{1}{2},
+\end{equation*}
+取主值 $0\le\theta\le\pi$，得
+\begin{equation*}
+	\theta=\frac{2\pi}{3}=120^\circ.
+\end{equation*}
+由于 $\theta\ne0,\pi$，转轴可由
+\begin{equation*}
+	\bn=\frac{1}{2\sin\theta}
+	\begin{bmatrix}
+		a_{32}-a_{23} \\
+		a_{13}-a_{31} \\
+		a_{21}-a_{12}
+	\end{bmatrix}
+\end{equation*}
+计算。代入式~\eqref{eq:Aij}：
+\begin{equation*}
+	\bn=\frac{1}{2\cdot(\sqrt3/2)}
+	\begin{bmatrix}1-0\\1-0\\1-0\end{bmatrix}
+	=\frac{1}{\sqrt3}\begin{bmatrix}1\\1\\1\end{bmatrix},
+\end{equation*}
+与特征向量~\eqref{eq:axis} 完全一致。因此 $\bA_{ij}$ 表示绕
+$\bn=[1,1,1]^{\mathrm{T}}/\sqrt3$ 旋转 $120^\circ$ 的转动。
+
+程序代码见 \texttt{src/dcm/}。
+\newpage
+% ============================================================
+\section{组合刚体元件的动力学建模}
+\label{sec:composite}
+\textbf{题目：}下图所示为一个在静止惯性坐标系 $o_0x_0y_0z_0$ 中作空间运动的刚体元件。刚体元件由一个高为 $H_1$ 的圆锥和一个高为 $H_2$ 的圆柱在端面固结构成，圆锥底圆半径和圆柱圆面半径均为 $R$，质量密度均为 $\rho$。圆锥和圆柱固结面圆心记为$o_1$，以 $o_1$ 为原点建立刚体元件的连体坐标系 $o_1x_1y_1z_1$，其中 $z_1$ 轴的正方向约定为从 $o_1$ 指向圆锥顶点。选取点 $o_1$ 在 $o_0x_0y_0z_0$ 中的位置列阵以及 $o_1x_1y_1z_1$ 相对于 $o_0x_0y_0z_0$ 的体内 ZYX 转角作为广义坐标，建立该刚体元件仅在重力（重力加速度在 $o_0x_0y_0z_0$ 中的三维投影列阵可记为 $\bg$）作用下的动力学方程，给出各矩阵的表达式.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.7\linewidth]{figures/组合刚体建模.jpg}
+  \caption{组合刚体}
+  \label{fig:composite_body}
+\end{figure}
+
+\textbf{解答：}取广义坐标
+\begin{equation*}
+	\bq=
+	\begin{bmatrix}
+		x_{o_0,o_1} \\ y_{o_0,o_1} \\ z_{o_0,o_1} \\
+		\theta_1 \\ \theta_2 \\ \theta_3
+	\end{bmatrix}
+	=
+	\begin{bmatrix}
+		\br_{o_0,o_1}\\
+		\bth
+	\end{bmatrix},
+\end{equation*}
+其中
+\begin{itemize}
+    \item $\br_{o_0,o_1}$ 为 $o_1$ 在全局惯性系中的位置列阵
+    \item $\bA_{o_0,o_1}=\bA_z(\theta_1)\bA_y(\theta_2)\bA_x(\theta_3)$
+\end{itemize}
+。记
+$c_i=\cos\theta_i$、$s_i=\sin\theta_i$，则
+\begin{equation*}
+	\bA_{o_0,o_1}=
+	\begin{bmatrix}
+		c_1c_2 & c_1s_2s_3-s_1c_3 & s_1s_3+c_1s_2c_3 \\
+		s_1c_2 & s_1s_2s_3+c_1c_3 & s_1s_2c_3-c_1s_3 \\
+		-s_2   & c_2s_3           & c_2c_3
+	\end{bmatrix}.
+\end{equation*}
+
+设刚体上任一点在 1 系中的坐标为 $\bl_{o_1,k}$，则
+\begin{equation*}
+	\br_{o_0,k}=\br_{o_0,o_1}+\bA_{o_0,o_1}\bl_{o_1,k}.
+\end{equation*}
+1 系相对 0 系的角速度为
+\begin{equation*}
+	\bom_{o_0,o_1|o_1}=\bH(\bth)\dot{\bth},
+	\qquad
+	\bH=
+	\begin{bmatrix}
+		-s_2   & 0    & 1 \\
+		c_2s_3 & c_3  & 0 \\
+		c_2c_3 & -s_3 & 0
+	\end{bmatrix},
+\end{equation*}
+且
+\begin{equation*}
+	\dot{\bH}=\sum_{k=1}^{3}\frac{\partial\bH}{\partial\theta_k}\dot\theta_k,
+	\qquad
+	\bal_{o_0,o_1|o_1}=\bH\ddot{\bth}+\dot{\bH}\dot{\bth}.
+\end{equation*}
+
+设质心 $C$ 在 1 系中的坐标为 $\bl_{o_1C}$，则
+\begin{equation*}
+	\br_{o_0C}=\br_{o_0,o_1}+\bA_{o_0,o_1}\bl_{o_1C},
+	\qquad
+	\dot{\br}_{o_0C}=\dot{\br}_{o_0,o_1}
+	+\bA_{o_0,o_1}\skewm{\omega}_{o_0,o_1|o_1}\bl_{o_1C},
+\end{equation*}
+\begin{equation*}
+	\ddot{\br}_{o_0C}=\ddot{\br}_{o_0,o_1}
+	+\bA_{o_0,o_1}\left(
+	\skewm{\alpha}_{o_0,o_1|o_1}
+	+\skewm{\omega}_{o_0,o_1|o_1}
+	\skewm{\omega}_{o_0,o_1|o_1}
+	\right)\bl_{o_1C}.
+\end{equation*}
+
+定义刚体六维速度
+\begin{equation*}
+	\bV_{o_1}=
+	\begin{bmatrix}
+		\bA_{o_0,o_1}^{\mathrm T}\dot{\br}_{o_0,o_1}\\
+		\bom_{o_0,o_1|o_1}
+	\end{bmatrix}
+	=
+	\begin{bmatrix}
+		\bA_{o_0,o_1}^{\mathrm T} & \bzero\\
+		\bzero & \bH
+	\end{bmatrix}
+	\begin{bmatrix}
+		\dot{\br}_{o_0,o_1}\\
+		\dot{\bth}
+	\end{bmatrix}
+	=\bPhi(\bth)\dot{\bq}.
+\end{equation*}
+刚体关于 $o_1$ 的惯性矩阵和动能为
+\begin{equation*}
+	\bM_{o_1}=
+	\begin{bmatrix}
+		m\bI_3 & m\skewm l_{o_1C}^{\mathrm T}\\
+		m\skewm l_{o_1C} & \bJ_{o_1}
+	\end{bmatrix},
+	\qquad
+	\bJ_{o_1}=\bJ_C
+	+m\skewm l_{o_1C}\skewm l_{o_1C}^{\mathrm T},
+\end{equation*}
+\begin{equation*}
+	T=\frac12\bV_{o_1}^{\mathrm T}\bM_{o_1}\bV_{o_1}
+	=\frac12\dot{\bq}^{\mathrm T}\bM(\bq)\dot{\bq}.
+\end{equation*}
+将 $\bV_{o_1}=\bPhi\dot{\bq}$ 代入，得
+\begin{equation*}
+	\bM(\bq)=\bPhi^{\mathrm T}\bM_{o_1}\bPhi
+	=
+	\begin{bmatrix}
+		m\bI_3
+		& m\bA_{o_0,o_1}\skewm l_{o_1C}^{\mathrm T}\bH\\[4pt]
+		m\bH^{\mathrm T}\skewm l_{o_1C}\bA_{o_0,o_1}^{\mathrm T}
+		& \bH^{\mathrm T}\bJ_{o_1}\bH
+	\end{bmatrix}.
+\end{equation*}
+
+重力势能为
+\begin{equation*}
+	V=-m\bg^{\mathrm T}
+	\left(\br_{o_0,o_1}+\bA_{o_0,o_1}\bl_{o_1C}\right).
+\end{equation*}
+利用
+$\partial(\bA_{o_0,o_1}\bl_{o_1C})/\partial\bth
+=-\bA_{o_0,o_1}\skewm l_{o_1C}\bH$，得广义力
+\begin{equation*}
+	\bQ=-(\partial V/\partial\bq)^{\mathrm T}
+	=
+	\begin{bmatrix}
+		m\bg\\
+		m\bH^{\mathrm T}\skewm l_{o_1C}
+		\bA_{o_0,o_1}^{\mathrm T}\bg
+	\end{bmatrix}.
+\end{equation*}
+
+对 $T$ 和 $V$ 取 Lagrange 方程
+\begin{equation*}
+	\frac{\mathrm d}{\mathrm dt}
+	\left(\frac{\partial T}{\partial\dot{\bq}}\right)^{\mathrm T}
+	-\left(\frac{\partial T}{\partial\bq}\right)^{\mathrm T}
+	+\left(\frac{\partial V}{\partial\bq}\right)^{\mathrm T}=0,
+\end{equation*}
+并记 $\bT_q=(\partial T/\partial\bq)^{\mathrm T}$，得
+\begin{equation*}
+	\bM(\bq)\ddot{\bq}
+	=\bQ-\dot{\bM}\dot{\bq}+\bT_q.
+\end{equation*}
+
+\textbf{组合体参数：}
+\begin{equation*}
+	m_1=\frac13\rho\pi R^2H_1,\qquad
+	m_2=\rho\pi R^2H_2,\qquad
+	m=m_1+m_2,
+\end{equation*}
+\begin{equation*}
+	\bl_{o_1C_1}=
+	\begin{bmatrix}0\\0\\H_1/4\end{bmatrix},\qquad
+	\bl_{o_1C_2}=
+	\begin{bmatrix}0\\0\\-H_2/2\end{bmatrix},\qquad
+	\bl_{o_1C}=
+	\begin{bmatrix}0\\0\\z_C\end{bmatrix},
+\end{equation*}
+\begin{equation*}
+	z_C=\frac{m_1H_1/4-m_2H_2/2}{m}
+	=\frac{H_1^2-6H_2^2}{4(H_1+3H_2)}.
+\end{equation*}
+圆锥、圆柱绕自身质心的转动惯量为
+\begin{equation*}
+	\begin{aligned}
+		\bJ_{C_1}&=\diag(J_{t1C},J_{t1C},J_{z1}),\\
+		J_{t1C}&=\frac{3}{20}m_1R^2+\frac{3}{80}m_1H_1^2,
+		\qquad
+		J_{z1}=\frac{3}{10}m_1R^2,
+	\end{aligned}
+\end{equation*}
+\begin{equation*}
+	\begin{aligned}
+		\bJ_{C_2}&=\diag(J_{t2C},J_{t2C},J_{z2}),\\
+		J_{t2C}&=\frac{1}{12}m_2(3R^2+H_2^2),
+		\qquad
+		J_{z2}=\frac12m_2R^2.
+	\end{aligned}
+\end{equation*}
+由平行轴定理，
+\begin{equation*}
+	\bJ_{o_1}=\bJ_C
+	+m\skewm l_{o_1C}\skewm l_{o_1C}^{\mathrm T}
+	=\diag(J_t,J_t,J_z),
+\end{equation*}
+其中
+\begin{equation*}
+	\bJ_C=\diag\!\left(J_t-mz_C^2,J_t-mz_C^2,J_z\right),
+\end{equation*}
+\begin{equation*}
+	\begin{aligned}
+		J_t&=\frac{3}{20}m_1R^2+\frac{1}{10}m_1H_1^2
+		+\frac14m_2R^2+\frac13m_2H_2^2,\\
+		J_z&=\frac{3}{10}m_1R^2+\frac12m_2R^2.
+	\end{aligned}
+\end{equation*}
+
+将 $\bl_{o_1C}=[0,0,z_C]^{\mathrm T}$ 和
+$\bJ_{o_1}=\diag(J_t,J_t,J_z)$ 代入，最终得到
+\begin{equation*}
+	\bM(\bq)\ddot{\bq}=\bh(\bq,\dot{\bq}),
+\end{equation*}
+为便于编程，先显式给出中间矩阵
+\begin{equation*}
+	\dot{\bH}=
+	\begin{bmatrix}
+		-c_2\dot\theta_2 & 0 & 0\\
+		-s_2s_3\dot\theta_2+c_2c_3\dot\theta_3
+		& -s_3\dot\theta_3 & 0\\
+		-s_2c_3\dot\theta_2-c_2s_3\dot\theta_3
+		& -c_3\dot\theta_3 & 0
+	\end{bmatrix},
+	\qquad
+	\bD=\diag(J_t,J_t,J_z),
+\end{equation*}
+\begin{equation*}
+	\bL=\skewm l_{o_1C}^{\mathrm T}\bH=
+	\begin{bmatrix}
+		z_Cc_2s_3 & z_Cc_3 & 0\\
+		z_Cs_2 & 0 & -z_C\\
+		0 & 0 & 0
+	\end{bmatrix},
+\end{equation*}
+\begin{equation*}
+	\dot{\bL}=
+	\begin{bmatrix}
+		z_C\left(-s_2s_3\dot\theta_2+c_2c_3\dot\theta_3\right)
+		& -z_Cs_3\dot\theta_3 & 0\\
+		z_Cc_2\dot\theta_2 & 0 & 0\\
+		0 & 0 & 0
+	\end{bmatrix}.
+\end{equation*}
+则 $\bM$ 和 $\bh$ 可按以下分块形式计算：
+\begin{equation*}
+	\bM(\bq)=
+	\begin{bmatrix}
+		m\bI_3 & m\bA_{o_0,o_1}\bL\\
+		m\bL^{\mathrm T}\bA_{o_0,o_1}^{\mathrm T}
+		& \bH^{\mathrm T}\bD\bH
+	\end{bmatrix},
+\end{equation*}
+\begin{equation*}
+	\bh(\bq,\dot{\bq})=
+	\begin{bmatrix}
+		\bh_r(\bq,\dot{\bq})\\
+		\bh_\theta(\bq,\dot{\bq})
+	\end{bmatrix},
+\end{equation*}
+其中
+\begin{equation*}
+	\bh_r=m\bg-m\bA_{o_0,o_1}
+	\left(\dot{\bL}
+	+\skewm{\omega}_{o_0,o_1|o_1}\bL\right)\dot{\bth},
+\end{equation*}
+\begin{equation*}
+	\bh_\theta=
+	m\bL^{\mathrm T}\bA_{o_0,o_1}^{\mathrm T}\bg
+	-\bH^{\mathrm T}\left(\bD\dot{\bH}
+	+\skewm{\omega}_{o_0,o_1|o_1}\bD\bH\right)\dot{\bth}.
+\end{equation*}
+编程时依次计算
+$\bA_{o_0,o_1}$、$\bH$、$\bL$、$\dot{\bH}$、$\dot{\bL}$、$\bD$，
+再组装 $\bM$ 的四个分块和 $\bh_r$、$\bh_\theta$，
+最后解线性方程组 $\bM\ddot{\bq}=\bh$ 即可。
+
+程序代码见 \texttt{src/composite\_body/}。
+\newpage
+\section{对讲义的一些意见}
+\subsection{一些格式上的瑕疵}
+\begin{itemize}
+    \item 式（5.16）、（5.17）、（5.27）、（5.38）、（6.1）、（6.4）、（6.61）、（6.80）中，$\boldsymbol{A}$头上的dot符号位置好像不太对
+
+\end{itemize}
+
+\subsection{对内容的一些想法}
+\begin{itemize}
+    \item 讲义前七章以拉格朗日方程为主线进行多体动力学方程的建立。第八章到第十章是用递推的形式建立系统的运动学和动力学方程，但是第十一章又回到拉格朗日方程的非递推形式，感觉第十一章和前七章放在一起更合适一些（可能认识比较浅）。
+    \item 附录C在讲义里没有用上，且罚函数对本科生而言没有概念
+    \item 讲义中第七章涉及到了张量相关概念，虽然上课有所补充，但是讲义里没有提及，私以为可以在附录里进行补充
+    \item 感觉可以补充一点例题，方便理解，如阿特伍德机等常见的牛顿力学问题用拉格朗日方法解题的一些实例，以体现优越性和增加趣味性。
+\end{itemize}
+ 
+\newpage
+\section*{\bfseries 附录\quad 程序与数据说明}
+\label{sec:appendix}
+
+本报告配套的 C++ 程序已放在 GitHub 仓库：
+\begin{center}
+	\url{https://github.com/weijianguizhou/MutibodyDynamics_cpp_ninja}
+\end{center}
+仓库的主要目录结构为
+\begin{verbatim}
+include/
+  math.hpp
+  fourbar.hpp
+  fourbar_dynamics.hpp
+  dcm.hpp
+  composite_body.hpp
+src/
+  main.cpp
+  math/
+  fourbar_statics/
+  fourbar_dynamics/
+  dcm/
+  composite_body/
+scripts/
+  plot_fourbar_dynamics.py
+  plot_composite_dynamics.py
+CMakeLists.txt
+\end{verbatim}
+开发环境为 CMake 4.3.2、Ninja 1.13.2、clang++ 23.1.6，依赖 Eigen 5.0.0，
+编辑器为 Zed。构建和运行命令为
+\begin{verbatim}
+cmake -S . -B build -G Ninja
+cmake --build build
+.\build\main.exe
+\end{verbatim}
+程序按以下五个部分组织，与报告章节的对应关系见表~\ref{tab:code-map}。
+\begin{table}[H]
+	\centering
+	\small
+	\caption{程序部分与报告章节对应关系}
+	\label{tab:code-map}
+	\begin{tabular}{cll}
+		\toprule
+		程序部分 & 报告章节 & 主要源文件 \\
+		\midrule
+		1 反对称矩阵 & 无单独章节 & \texttt{src/math/skew\_matrix.cpp} \\
+		2 四连杆静力学 & 第 1、2 节 & \texttt{src/fourbar\_statics/} \\
+		3 四连杆动力学 & 第 3 节 & \texttt{src/fourbar\_dynamics/} \\
+		4 方向余弦矩阵 & 第 4 节 & \texttt{src/dcm/} \\
+		5 组合体动力学 & 第 5 节 & \texttt{src/composite\_body/} \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+各模块内部按函数拆分为独立的 \texttt{.cpp} 文件。其中第 3 节的指标-1 DAE
+求解与 RK4 步进分别位于 \path{src/math/solve_dae_system.cpp} 和
+\path{src/math/rk4_step.cpp}。程序先读入三个数验证反对称矩阵，然后依次完成
+四连杆静力学的 Newton--Raphson 全部驻点求解、四连杆动力学的指标-1 DAE
+积分、方向余弦矩阵验证，最后采用报告附录给定的组合体初值积分 2 s。
+除第 1 项反对称矩阵测试外，程序不再从键盘读取参数：四连杆参数和初值分别
+定义在 \path{include/fourbar.hpp}、\path{include/fourbar_dynamics.hpp}，
+组合体参数和初值定义在 \path{include/composite_body.hpp}，数值均与报告一致。
+
+\section*{\bfseries 附录\quad 组合体数值算例}
+\label{sec:composite-example}
+
+第 5 节给出组合体的通用动力学方程。为验证程序实现，取
+\begin{equation*}
+	H_1=4.0\,\mathrm{m},\quad
+	H_2=3.0\,\mathrm{m},\quad
+	R=1.2\,\mathrm{m},\quad
+	\rho=1000\,\mathrm{kg/m^3},\quad
+	g=9.8\,\mathrm{m/s^2},
+\end{equation*}
+初始状态为
+\begin{equation*}
+	\begin{aligned}
+		\bq_0&=\begin{bmatrix}0&0&0&0.3&0.4&0.5\end{bmatrix}^{\mathrm T},\\
+		\dot{\bq}_0&=\begin{bmatrix}0.2&-0.1&0.3&0.4&-0.2&0.7\end{bmatrix}^{\mathrm T},
+	\end{aligned}
+\end{equation*}
+其中位置和姿态角的单位分别为 m、rad，速度和角速度的单位分别为
+m/s、rad/s。采用固定步长 RK4，步长 \(10^{-5}\,\mathrm{s}\)，每
+\(0.01\,\mathrm{s}\) 记录一次，积分 \(2\,\mathrm{s}\)，结果如图~\ref{fig:composite-result}。
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\linewidth]{figures/composite_dynamics.png}
+	\caption{组合体动力学数值结果：(a) 位置；(b) 姿态角；(c) 机械能漂移}
+	\label{fig:composite-result}
+\end{figure}
+
+图~\ref{fig:composite-result}(a)(b) 给出了组合体质心位置和 ZYX 姿态角随时间的变化，
+图~\ref{fig:composite-result}(c) 中的机械能漂移始终保持在很小的范围内，且没有随时间
+增长的趋势，说明所采用的动力学模型和数值积分是稳定的。
+
+\section*{\bfseries 附录\quad AI工具使用说明}
+
+本报告使用开源 AI 工具 OpenCode（使用模型为 DeepSeek V4.1Flash）辅助完成 \LaTeX{} 模板制作、公式检查以及程序代码的编写与调试。代码方面主要包括：将报告中的四连杆静力学、四连杆动力学、方向余弦矩阵和组合体动力学公式整理为 C++ 实现；辅助编写基于 Eigen 的矩阵运算、Newton 迭代、指标-1 DAE 求解和 RK4 积分等模块；辅助完成 Python 绘图脚本及 README 说明。AI 生成的内容均经本人核对、运行验证和修改，本人对报告及程序内容负责。
+
+\end{document}

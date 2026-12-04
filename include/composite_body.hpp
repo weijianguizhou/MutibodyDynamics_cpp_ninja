@@ -5,12 +5,37 @@
 #include <Eigen/Dense>
 
 struct CompositeBodyParams {
-    double H1 = 4.0;
-    double H2 = 3.0;
-    double R = 1.2;
-    double rho = 1000.0;
-    double g = 9.8;
+    double H1;
+    double H2;
+    double R;
+    double rho;
+    double g;
 };
+
+// 报告附录组合体数值算例给定的参数。
+inline CompositeBodyParams report_composite_params()
+{
+    CompositeBodyParams params;
+    params.H1 = 4.0;
+    params.H2 = 3.0;
+    params.R = 1.2;
+    params.rho = 1000.0;
+    params.g = 9.8;
+    return params;
+}
+
+// 报告附录组合体数值算例给定的初始状态。
+inline Eigen::VectorXd report_composite_initial_state()
+{
+    Eigen::VectorXd state(12);
+    state << 0.0, 0.0, 0.0, 0.3, 0.4, 0.5,
+             0.2, -0.1, 0.3, 0.4, -0.2, 0.7;
+    return state;
+}
+
+inline constexpr double composite_dt = 1e-5;
+inline constexpr double composite_t_end = 2.0;
+inline constexpr double composite_record_interval = 0.01;
 
 struct CompositeBodyProperties {
     double m1 = 0.0;
