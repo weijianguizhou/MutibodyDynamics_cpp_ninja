@@ -583,24 +583,24 @@ $\bn=[1,1,1]^{\mathrm{T}}/\sqrt3$ 旋转 $120^\circ$ 的转动。
 \begin{equation*}
 	\bq=
 	\begin{bmatrix}
-		x_{o_0,o_1} \\ y_{o_0,o_1} \\ z_{o_0,o_1} \\
+		x_{o_0o_1} \\ y_{o_0o_1} \\ z_{o_0o_1} \\
 		\theta_1 \\ \theta_2 \\ \theta_3
 	\end{bmatrix}
 	=
 	\begin{bmatrix}
-		\br_{o_0,o_1}\\
+		\br_{o_0o_1}\\
 		\bth
 	\end{bmatrix},
 \end{equation*}
 其中
 \begin{itemize}
-    \item $\br_{o_0,o_1}$ 为 $o_1$ 在全局惯性系中的位置列阵
-    \item $\bA_{o_0,o_1}=\bA_z(\theta_1)\bA_y(\theta_2)\bA_x(\theta_3)$
+    \item $\br_{o_0o_1}$ 为 $o_1$ 在全局惯性系中的位置列阵
+    \item $\bA_{01}=\bA_z(\theta_1)\bA_y(\theta_2)\bA_x(\theta_3)$
 \end{itemize}
 。记
 $c_i=\cos\theta_i$、$s_i=\sin\theta_i$，则
 \begin{equation*}
-	\bA_{o_0,o_1}=
+	\bA_{01}=
 	\begin{bmatrix}
 		c_1c_2 & c_1s_2s_3-s_1c_3 & s_1s_3+c_1s_2c_3 \\
 		s_1c_2 & s_1s_2s_3+c_1c_3 & s_1s_2c_3-c_1s_3 \\
@@ -608,13 +608,13 @@ $c_i=\cos\theta_i$、$s_i=\sin\theta_i$，则
 	\end{bmatrix}.
 \end{equation*}
 
-设刚体上任一点在 1 系中的坐标为 $\bl_{o_1,k}$，则
+设刚体上任一点在 1 系中的坐标为 $\bl_{o_1k}$，则
 \begin{equation*}
-	\br_{o_0,k}=\br_{o_0,o_1}+\bA_{o_0,o_1}\bl_{o_1,k}.
+	\br_{o_0k|0}=\br_{o_0o_1|0}+\bA_{01}\bl_{o_1k|1}.
 \end{equation*}
 1 系相对 0 系的角速度为
 \begin{equation*}
-	\bom_{o_0,o_1|o_1}=\bH(\bth)\dot{\bth},
+	\bom_{01|1}=\bH(\bth)\dot{\bth},
 	\qquad
 	\bH=
 	\begin{bmatrix}
@@ -627,53 +627,62 @@ $c_i=\cos\theta_i$、$s_i=\sin\theta_i$，则
 \begin{equation*}
 	\dot{\bH}=\sum_{k=1}^{3}\frac{\partial\bH}{\partial\theta_k}\dot\theta_k,
 	\qquad
-	\bal_{o_0,o_1|o_1}=\bH\ddot{\bth}+\dot{\bH}\dot{\bth}.
+	\bal_{01|1}=\bH\ddot{\bth}+\dot{\bH}\dot{\bth}.
 \end{equation*}
 
-设质心 $C$ 在 1 系中的坐标为 $\bl_{o_1C}$，则
+设质心 $C$ 在 1 系中的坐标为 $\bl_{o_1C|1}$，则
 \begin{equation*}
-	\br_{o_0C}=\br_{o_0,o_1}+\bA_{o_0,o_1}\bl_{o_1C},
+	\br_{o_0C|0}=\br_{o_0o_1|0}+\bA_{01}\bl_{o_1C|1},
 	\qquad
-	\dot{\br}_{o_0C}=\dot{\br}_{o_0,o_1}
-	+\bA_{o_0,o_1}\skewm{\omega}_{o_0,o_1|o_1}\bl_{o_1C},
-\end{equation*}
-\begin{equation*}
-	\ddot{\br}_{o_0C}=\ddot{\br}_{o_0,o_1}
-	+\bA_{o_0,o_1}\left(
-	\skewm{\alpha}_{o_0,o_1|o_1}
-	+\skewm{\omega}_{o_0,o_1|o_1}
-	\skewm{\omega}_{o_0,o_1|o_1}
-	\right)\bl_{o_1C}.
+	\dot{\br}_{o_0C}=\dot{\br}_{o_0o_1}
+	+\bA_{01}\skewm{\omega}_{01|1}\bl_{o_1C|1},
 \end{equation*}
 
 定义刚体六维速度
 \begin{equation*}
 	\bV_{o_1}=
 	\begin{bmatrix}
-		\bA_{o_0,o_1}^{\mathrm T}\dot{\br}_{o_0,o_1}\\
-		\bom_{o_0,o_1|o_1}
+		\bA_{01}^{\mathrm T}\dot{\br}_{o_0o_1|0}\\
+		\bom_{01|1}
 	\end{bmatrix}
 	=
 	\begin{bmatrix}
-		\bA_{o_0,o_1}^{\mathrm T} & \bzero\\
+		\bA_{01}^{\mathrm T} & \bzero\\
 		\bzero & \bH
 	\end{bmatrix}
 	\begin{bmatrix}
-		\dot{\br}_{o_0,o_1}\\
+		\dot{\br}_{o_0o_1|0}\\
 		\dot{\bth}
 	\end{bmatrix}
 	=\bPhi(\bth)\dot{\bq}.
 \end{equation*}
+记 $\bl_{o_1k}=[x_{1k},y_{1k},z_{1k}]^{\mathrm T}$。刚体关于 $o_1$ 点、在 1 系中表达的转动惯量张量为
+\begin{equation*}
+	\setlength{\arraycolsep}{3pt}
+	\begin{aligned}
+		\bJ_{o_1 \mid o_1}
+		&=\sum_{k=1}^{N}m_k\skewm l_{o_1k}\skewm l_{o_1k}^{\mathrm T}\\
+		&=\begin{bmatrix}
+			\sum_{k=1}^{N}m_k\left(y_{1k}^2+z_{1k}^2\right)
+			& -\sum_{k=1}^{N}m_k x_{1k} y_{1k}
+			& -\sum_{k=1}^{N}m_k x_{1k} z_{1k}\\[4pt]
+			-\sum_{k=1}^{N}m_k x_{1k} y_{1k}
+			& \sum_{k=1}^{N}m_k\left(x_{1k}^2+z_{1k}^2\right)
+			& -\sum_{k=1}^{N}m_k y_{1k} z_{1k}\\[4pt]
+			-\sum_{k=1}^{N}m_k x_{1k} z_{1k}
+			& -\sum_{k=1}^{N}m_k y_{1k} z_{1k}
+			& \sum_{k=1}^{N}m_k\left(x_{1k}^2+y_{1k}^2\right)
+		\end{bmatrix}.
+	\end{aligned}
+\end{equation*}
+对连续体，上式中的求和应改为密度积分；本文的组合体将在下文由圆锥、圆柱的标准转动惯量经平行轴定理合成。
 刚体关于 $o_1$ 的惯性矩阵和动能为
 \begin{equation*}
 	\bM_{o_1}=
 	\begin{bmatrix}
 		m\bI_3 & m\skewm l_{o_1C}^{\mathrm T}\\
-		m\skewm l_{o_1C} & \bJ_{o_1}
-	\end{bmatrix},
-	\qquad
-	\bJ_{o_1}=\bJ_C
-	+m\skewm l_{o_1C}\skewm l_{o_1C}^{\mathrm T},
+		m\skewm l_{o_1C} & \bJ_{o_1 \mid o_1}
+	\end{bmatrix}.
 \end{equation*}
 \begin{equation*}
 	T=\frac12\bV_{o_1}^{\mathrm T}\bM_{o_1}\bV_{o_1}
@@ -685,27 +694,27 @@ $c_i=\cos\theta_i$、$s_i=\sin\theta_i$，则
 	=
 	\begin{bmatrix}
 		m\bI_3
-		& m\bA_{o_0,o_1}\skewm l_{o_1C}^{\mathrm T}\bH\\[4pt]
-		m\bH^{\mathrm T}\skewm l_{o_1C}\bA_{o_0,o_1}^{\mathrm T}
-		& \bH^{\mathrm T}\bJ_{o_1}\bH
+		& m\bA_{01}\skewm l_{o_1C}^{\mathrm T}\bH\\[4pt]
+		m\bH^{\mathrm T}\skewm l_{o_1C}\bA_{01}^{\mathrm T}
+		& \bH^{\mathrm T}\bJ_{o_1 \mid o_1}\bH
 	\end{bmatrix}.
 \end{equation*}
 
 重力势能为
 \begin{equation*}
 	V=-m\bg^{\mathrm T}
-	\left(\br_{o_0,o_1}+\bA_{o_0,o_1}\bl_{o_1C}\right).
+	\left(\br_{o_0o_1}+\bA_{01}\bl_{o_1C}\right).
 \end{equation*}
 利用
-$\partial(\bA_{o_0,o_1}\bl_{o_1C})/\partial\bth
-=-\bA_{o_0,o_1}\skewm l_{o_1C}\bH$，得广义力
+$\partial(\bA_{01}\bl_{o_1C})/\partial\bth
+=-\bA_{01}\skewm l_{o_1C}\bH$，得广义力
 \begin{equation*}
 	\bQ=-(\partial V/\partial\bq)^{\mathrm T}
 	=
 	\begin{bmatrix}
 		m\bg\\
 		m\bH^{\mathrm T}\skewm l_{o_1C}
-		\bA_{o_0,o_1}^{\mathrm T}\bg
+		\bA_{01}^{\mathrm T}\bg
 	\end{bmatrix}.
 \end{equation*}
 
@@ -757,16 +766,11 @@ $\partial(\bA_{o_0,o_1}\bl_{o_1C})/\partial\bth
 		J_{z2}=\frac12m_2R^2.
 	\end{aligned}
 \end{equation*}
-由平行轴定理，
+由平行轴定理，将圆锥、圆柱绕各自质心的转动惯量平移到 $o_1$ 后相加，得
 \begin{equation*}
-	\bJ_{o_1}=\bJ_C
-	+m\skewm l_{o_1C}\skewm l_{o_1C}^{\mathrm T}
-	=\diag(J_t,J_t,J_z),
+	\bJ_{o_1 \mid o_1}=\diag(J_t,J_t,J_z),
 \end{equation*}
 其中
-\begin{equation*}
-	\bJ_C=\diag\!\left(J_t-mz_C^2,J_t-mz_C^2,J_z\right),
-\end{equation*}
 \begin{equation*}
 	\begin{aligned}
 		J_t&=\frac{3}{20}m_1R^2+\frac{1}{10}m_1H_1^2
@@ -776,7 +780,7 @@ $\partial(\bA_{o_0,o_1}\bl_{o_1C})/\partial\bth
 \end{equation*}
 
 将 $\bl_{o_1C}=[0,0,z_C]^{\mathrm T}$ 和
-$\bJ_{o_1}=\diag(J_t,J_t,J_z)$ 代入，最终得到
+$\bJ_{o_1 \mid o_1}=\diag(J_t,J_t,J_z)$ 代入，最终得到
 \begin{equation*}
 	\bM(\bq)\ddot{\bq}=\bh(\bq,\dot{\bq}),
 \end{equation*}
@@ -814,11 +818,42 @@ $\bJ_{o_1}=\diag(J_t,J_t,J_z)$ 代入，最终得到
 \begin{equation*}
 	\bM(\bq)=
 	\begin{bmatrix}
-		m\bI_3 & m\bA_{o_0,o_1}\bL\\
-		m\bL^{\mathrm T}\bA_{o_0,o_1}^{\mathrm T}
+		m\bI_3 & m\bA_{01}\bL\\
+		m\bL^{\mathrm T}\bA_{01}^{\mathrm T}
 		& \bH^{\mathrm T}\bD\bH
-	\end{bmatrix},
+	\end{bmatrix}.
 \end{equation*}
+为得到 $\bh$ 的分块表达式，将代入后的动能写成
+\begin{equation*}
+	T=\frac12 m\dot{\br}^{\mathrm T}\dot{\br}
+	+m\dot{\br}^{\mathrm T}\bA_{01}\bL\dot{\bth}
+	+\frac12\dot{\bth}^{\mathrm T}\bH^{\mathrm T}\bD\bH\dot{\bth}.
+\end{equation*}
+由 $\dot{\bA}_{01}=\bA_{01}\skewm{\omega}_{01|1}$，得
+\begin{equation*}
+	\dot{\bM}\dot{\bq}=
+	\begin{bmatrix}
+		m\bA_{01}\left(\dot{\bL}+\skewm{\omega}_{01|1}\bL\right)\dot{\bth}\\
+		m\left(\dot{\bL}+\skewm{\omega}_{01|1}\bL\right)^{\mathrm T}\bA_{01}^{\mathrm T}\dot{\br}
+		+\left(\dot{\bH}^{\mathrm T}\bD\bH+\bH^{\mathrm T}\bD\dot{\bH}\right)\dot{\bth}
+	\end{bmatrix}.
+\end{equation*}
+利用
+\begin{equation*}
+	\left(\frac{\partial}{\partial\bth}
+	\left(m\dot{\br}^{\mathrm T}\bA_{01}\bL\dot{\bth}\right)\right)^{\mathrm T}
+	=m\left(\dot{\bL}+\skewm{\omega}_{01|1}\bL\right)^{\mathrm T}\bA_{01}^{\mathrm T}\dot{\br},
+\end{equation*}
+\begin{equation*}
+	\begin{aligned}
+		&\left(\frac{\partial}{\partial\bth}
+		\left(\frac12\dot{\bth}^{\mathrm T}\bH^{\mathrm T}\bD\bH\dot{\bth}\right)\right)^{\mathrm T}
+		-\left(\dot{\bH}^{\mathrm T}\bD\bH+\bH^{\mathrm T}\bD\dot{\bH}\right)\dot{\bth}\\
+		&\qquad=-\bH^{\mathrm T}\left(\bD\dot{\bH}
+		+\skewm{\omega}_{01|1}\bD\bH\right)\dot{\bth},
+	\end{aligned}
+\end{equation*}
+可知 $\dot{\br}$ 相关项相消，旋转项合并，代回 $\bQ$ 得
 \begin{equation*}
 	\bh(\bq,\dot{\bq})=
 	\begin{bmatrix}
@@ -828,18 +863,18 @@ $\bJ_{o_1}=\diag(J_t,J_t,J_z)$ 代入，最终得到
 \end{equation*}
 其中
 \begin{equation*}
-	\bh_r=m\bg-m\bA_{o_0,o_1}
+	\bh_r=m\bg-m\bA_{01}
 	\left(\dot{\bL}
-	+\skewm{\omega}_{o_0,o_1|o_1}\bL\right)\dot{\bth},
+	+\skewm{\omega}_{01|1}\bL\right)\dot{\bth},
 \end{equation*}
 \begin{equation*}
 	\bh_\theta=
-	m\bL^{\mathrm T}\bA_{o_0,o_1}^{\mathrm T}\bg
+	m\bL^{\mathrm T}\bA_{01}^{\mathrm T}\bg
 	-\bH^{\mathrm T}\left(\bD\dot{\bH}
-	+\skewm{\omega}_{o_0,o_1|o_1}\bD\bH\right)\dot{\bth}.
+	+\skewm{\omega}_{01|1}\bD\bH\right)\dot{\bth}.
 \end{equation*}
 编程时依次计算
-$\bA_{o_0,o_1}$、$\bH$、$\bL$、$\dot{\bH}$、$\dot{\bL}$、$\bD$，
+$\bA_{01}$、$\bH$、$\bL$、$\dot{\bH}$、$\dot{\bL}$、$\bD$，
 再组装 $\bM$ 的四个分块和 $\bh_r$、$\bh_\theta$，
 最后解线性方程组 $\bM\ddot{\bq}=\bh$ 即可。
 
@@ -858,8 +893,9 @@ $\bA_{o_0,o_1}$、$\bH$、$\bL$、$\dot{\bH}$、$\dot{\bL}$、$\bD$，
     \item 附录C在讲义里没有用上，且罚函数对本科生而言没有概念
     \item 讲义中第七章涉及到了张量相关概念，虽然上课有所补充，但是讲义里没有提及，私以为可以在附录里进行补充
     \item 感觉可以补充一点例题，方便理解，如阿特伍德机等常见的牛顿力学问题用拉格朗日方法解题的一些实例，以体现优越性和增加趣味性。
+    \item 觉得可以增加一点编程的示例，像MATLAB的实时脚本和Python的Jupyter Notebook一样
 \end{itemize}
- 
+
 \newpage
 \section*{\bfseries 附录\quad 程序与数据说明}
 \label{sec:appendix}
@@ -951,7 +987,7 @@ m/s、rad/s。采用固定步长 RK4，步长 \(10^{-5}\,\mathrm{s}\)，每
 	\label{fig:composite-result}
 \end{figure}
 
-图~\ref{fig:composite-result}(a)(b) 给出了组合体质心位置和 ZYX 姿态角随时间的变化，
+图~\ref{fig:composite-result}(a)(b) 给出了点 $o_1$ 的位置和 ZYX 姿态角随时间的变化，
 图~\ref{fig:composite-result}(c) 中的机械能漂移始终保持在很小的范围内，且没有随时间
 增长的趋势，说明所采用的动力学模型和数值积分是稳定的。
 
